@@ -21,7 +21,7 @@ public class TC005_AgeFactorPageValidation extends BaseTest {
         tp = new TopNavigation(driver);
     }
 
-    @Test(priority = 1, groups = {"Regression","Master","UI","Functionality"})
+    @Test(priority = 1, groups = {"Regression","Master","UI","Functionality","Smoke"})
     public void goToAgeFactor() {
         logger.info("**** Started TC008_AgeFactorPageValidation ****");
         try {
@@ -105,7 +105,7 @@ public class TC005_AgeFactorPageValidation extends BaseTest {
         }
     }
 
-    @Test(priority = 3, groups = {"Regression","Master","Functionality"})
+    @Test(priority = 3, groups = {"Regression","Master","Functionality","Smoke"})
     public void gotoHeartPulse() {
         try {
             logger.info("Navigating to Heart Pulse section from Age Factor/Home");
@@ -120,7 +120,7 @@ public class TC005_AgeFactorPageValidation extends BaseTest {
         }
     }
 
-    @Test(priority = 4, groups = {"Sanity","Master","Functionality"})
+    @Test(priority = 4, groups = {"Sanity","Master","Functionality","Smoke"})
     public void gotoBloodPressure() {
         try {
             logger.info("Navigating to Blood Pressure section from Age Factor/Heart Pulse");
@@ -135,7 +135,7 @@ public class TC005_AgeFactorPageValidation extends BaseTest {
         }
     }
 
-    @Test(priority = 5, groups = {"Regression","Master","Functionality"})
+    @Test(priority = 5, groups = {"Regression","Master","Functionality","Smoke"})
     public void gotoTeamDetails() {
         try {
             logger.info("Navigating to Team Details section from Age Factor");

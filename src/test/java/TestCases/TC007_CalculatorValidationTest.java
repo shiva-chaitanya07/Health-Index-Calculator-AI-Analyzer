@@ -48,7 +48,7 @@ public class TC007_CalculatorValidationTest extends BaseTest {
         }
     }
 
-    @Test(priority = 3, groups = {"Regression","Master","UI"})
+    @Test(priority = 3, groups = {"Regression","Master","UI","Smoke"})
     public void isPulseRateFieldPresent() {
         try {
             logger.info("Validating that the Pulse Rate field is present in the calculator form");
@@ -72,7 +72,7 @@ public class TC007_CalculatorValidationTest extends BaseTest {
         }
     }
 
-    @Test(priority = 5, groups = {"Regression","Master","UI"})
+    @Test(priority = 5, groups = {"Regression","Master","UI","Smoke"})
     public void isCalculateButtonPresentAndClickable() {
         try {
             logger.info("Validating that the Calculate button is present and clickable");
@@ -85,7 +85,7 @@ public class TC007_CalculatorValidationTest extends BaseTest {
         logger.info("**** Finished TC012_CalculatorValidationTest ****");
     }
 
-    @Test(dataProvider = "dp", dataProviderClass = DataProviders.MainDataProvider.class,groups = {"Master","Sanity","Functionality"})
+    @Test(dataProvider = "dp", dataProviderClass = DataProviders.MainDataProvider.class,groups = {"Master","Sanity","Functionality","Smoke"})
     void setData(String age, String pulse, String bp, String testType, String testResult) throws Exception {
         logger.info("**** Started TC013_CalculatorFunctionalityTest iteration ****");
         logger.info(String.format("Test data => Age: %s | Pulse: %s | BP: %s | Type: %s | Expected: %s",

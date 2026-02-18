@@ -1,0 +1,15 @@
+🤖 AI FAILURE ANALYSIS
+========================
+
+**ROOT CAUSE:**  
+The test failed because invalid input values (e.g., "160/91" and "Negative") were not properly validated by the application. Instead of rejecting these inputs, the system navigated to the result page, which violates the expected behavior.
+
+**SOLUTION:**  
+1. Update the application code to validate inputs like "160/91" (non-numeric) and "Negative" (invalid keyword) before proceeding.  
+2. Add proper error handling to display validation messages for invalid inputs.  
+3. Enhance the test case to assert the presence of validation messages and ensure no navigation occurs for invalid inputs.
+
+**PREVENTION:**  
+1. Implement stricter input validation rules in the application.  
+2. Add boundary and negative test cases to the test suite to cover invalid input scenarios.  
+3. Use data-driven testing to systematically test various invalid input combinations.

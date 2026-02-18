@@ -1,0 +1,1624 @@
+2026-01-29 10:02:52 INFO  TC001_URL_Validation:29 - **** Starting TC001_URL_Validation ****
+2026-01-29 10:02:52 INFO  TC001_URL_Validation:31 - Navigating to the configured application URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:02:52 INFO  TC001_URL_Validation:35 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:02:52 INFO  TC001_URL_Validation:38 - Successfully loaded the exact configured application URL
+2026-01-29 10:02:56 INFO  TC001_URL_Validation:50 - Validating that the homepage is loaded and key UI elements are present
+2026-01-29 10:02:56 INFO  TC001_URL_Validation:53 - Homepage is loaded successfully with navbar, left image, and calculator fields
+2026-01-29 10:02:56 INFO  TC001_URL_Validation:58 - **** Finished TC001_URL_Validation ****
+2026-01-29 10:03:01 INFO  TC002_HomePageValidationTest:26 - **** Started TC002_HomePageValidationTest ****
+2026-01-29 10:03:01 INFO  TC002_HomePageValidationTest:28 - Navigating to homepage
+2026-01-29 10:03:01 INFO  TC002_HomePageValidationTest:32 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 10:03:01 INFO  TC002_HomePageValidationTest:34 - Successfully navigated to homepage
+2026-01-29 10:03:06 INFO  TC002_HomePageValidationTest:110 - Navigating to Heart Pulse page from Home
+2026-01-29 10:03:06 INFO  TC002_HomePageValidationTest:113 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 10:03:06 INFO  TC002_HomePageValidationTest:115 - Successfully navigated to Heart Pulse section
+2026-01-29 10:03:11 INFO  TC002_HomePageValidationTest:44 - Validating the image in the left frame on Home page
+2026-01-29 10:03:11 INFO  TC002_HomePageValidationTest:46 - Left image is present
+2026-01-29 10:03:16 INFO  TC002_HomePageValidationTest:125 - Navigating to Blood Pressure page from Home
+2026-01-29 10:03:16 INFO  TC002_HomePageValidationTest:128 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 10:03:16 INFO  TC002_HomePageValidationTest:130 - Successfully navigated to Blood Pressure section
+2026-01-29 10:03:20 INFO  TC002_HomePageValidationTest:56 - Validating the calculator form heading on Home page
+2026-01-29 10:03:20 INFO  TC002_HomePageValidationTest:58 - Form heading is present
+2026-01-29 10:03:25 INFO  TC002_HomePageValidationTest:140 - Navigating to Age Factor page from Home
+2026-01-29 10:03:25 INFO  TC002_HomePageValidationTest:143 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 10:03:25 INFO  TC002_HomePageValidationTest:145 - Successfully navigated to Age Factor section
+2026-01-29 10:03:30 INFO  TC002_HomePageValidationTest:68 - Validating the fields in the calculator form on Home page
+2026-01-29 10:03:30 INFO  TC002_HomePageValidationTest:70 - All required calculator form fields are present
+2026-01-29 10:03:35 INFO  TC002_HomePageValidationTest:155 - Navigating to Team Details page from Home
+2026-01-29 10:03:35 INFO  TC002_HomePageValidationTest:158 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 10:03:35 INFO  TC002_HomePageValidationTest:160 - Successfully navigated to Team Details section
+2026-01-29 10:03:40 INFO  TC002_HomePageValidationTest:80 - Validating the presence of the top navigation bar on Home page
+2026-01-29 10:03:40 INFO  TC002_HomePageValidationTest:82 - Top navigation bar is present
+2026-01-29 10:03:40 INFO  TC002_HomePageValidationTest:87 - **** Finished TC002_HomePageValidationTest ****
+2026-01-29 10:03:45 INFO  TC002_HomePageValidationTest:170 - Navigating to Home page via logo text
+2026-01-29 10:03:45 INFO  TC002_HomePageValidationTest:173 - Current URL after navigating via logo text: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 10:03:45 INFO  TC002_HomePageValidationTest:175 - Successfully navigated to Home via logo text
+2026-01-29 10:03:45 INFO  TC002_HomePageValidationTest:180 - **** Finished TC003_HomePageFunctionalityTest ****
+2026-01-29 10:03:49 INFO  TC003_HeartPulsePageValidationTest:24 - **** Started TC004_HeartPulsePageValidationTest ****
+2026-01-29 10:03:49 INFO  TC003_HeartPulsePageValidationTest:26 - Navigating to Heart Pulse section
+2026-01-29 10:03:49 INFO  TC003_HeartPulsePageValidationTest:29 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 10:03:49 INFO  TC003_HeartPulsePageValidationTest:31 - Successfully navigated to Heart Pulse section
+2026-01-29 10:03:54 INFO  TC003_HeartPulsePageValidationTest:118 - Navigating to Home section from Heart Pulse page
+2026-01-29 10:03:54 INFO  TC003_HeartPulsePageValidationTest:121 - Current URL after navigating to Home: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 10:03:54 INFO  TC003_HeartPulsePageValidationTest:123 - Successfully navigated to Home section
+2026-01-29 10:03:59 INFO  TC003_HeartPulsePageValidationTest:41 - Validating the presence of top navigation bar on Heart Pulse page
+2026-01-29 10:03:59 INFO  TC003_HeartPulsePageValidationTest:43 - Top navigation bar is present
+2026-01-29 10:04:04 INFO  TC003_HeartPulsePageValidationTest:133 - Navigating to Blood Pressure section from Heart Pulse/Home
+2026-01-29 10:04:05 INFO  TC003_HeartPulsePageValidationTest:136 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 10:04:05 INFO  TC003_HeartPulsePageValidationTest:138 - Successfully navigated to Blood Pressure section
+2026-01-29 10:04:09 INFO  TC003_HeartPulsePageValidationTest:53 - Validating the main heading on Heart Pulse page
+2026-01-29 10:04:09 INFO  TC003_HeartPulsePageValidationTest:55 - Main heading is present
+2026-01-29 10:04:14 INFO  TC003_HeartPulsePageValidationTest:148 - Navigating to Age Factor section
+2026-01-29 10:04:14 INFO  TC003_HeartPulsePageValidationTest:151 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 10:04:14 INFO  TC003_HeartPulsePageValidationTest:153 - Successfully navigated to Age Factor section
+2026-01-29 10:04:19 INFO  TC003_HeartPulsePageValidationTest:65 - Validating the sub-heading on Heart Pulse page
+2026-01-29 10:04:19 INFO  TC003_HeartPulsePageValidationTest:67 - Sub-heading is present
+2026-01-29 10:04:24 INFO  TC003_HeartPulsePageValidationTest:163 - Navigating to Team Details section
+2026-01-29 10:04:24 INFO  TC003_HeartPulsePageValidationTest:166 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 10:04:24 INFO  TC003_HeartPulsePageValidationTest:168 - Successfully navigated to Team Details section
+2026-01-29 10:04:24 INFO  TC003_HeartPulsePageValidationTest:173 - **** Finished TC005_HeartPulseFunctionalityTest ****
+2026-01-29 10:04:29 INFO  TC003_HeartPulsePageValidationTest:77 - Validating the informational text/description on Heart Pulse page
+2026-01-29 10:04:29 INFO  TC003_HeartPulsePageValidationTest:79 - Informational text is present
+2026-01-29 10:04:34 INFO  TC003_HeartPulsePageValidationTest:89 - Validating the pulse rate table on Heart Pulse page
+2026-01-29 10:04:34 INFO  TC003_HeartPulsePageValidationTest:91 - Pulse rate table is present
+2026-01-29 10:04:34 INFO  TC003_HeartPulsePageValidationTest:96 - **** Finished TC004_HeartPulsePageValidationTest ****
+2026-01-29 10:04:39 INFO  TC004_BloodPressurePageValidationTest:26 - **** Started TC006_BloodPressurePageValidationTest ****
+2026-01-29 10:04:39 INFO  TC004_BloodPressurePageValidationTest:28 - Navigating to Blood Pressure section via top navigation
+2026-01-29 10:04:39 INFO  TC004_BloodPressurePageValidationTest:31 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 10:04:39 INFO  TC004_BloodPressurePageValidationTest:33 - Successfully navigated to Blood Pressure section
+2026-01-29 10:04:44 INFO  TC004_BloodPressurePageValidationTest:96 - Navigating to Home section from Blood Pressure page
+2026-01-29 10:04:44 INFO  TC004_BloodPressurePageValidationTest:99 - Current URL after navigating to Home: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 10:04:44 INFO  TC004_BloodPressurePageValidationTest:101 - Successfully navigated to Home section
+2026-01-29 10:04:49 INFO  TC004_BloodPressurePageValidationTest:43 - Validating the presence of the top navigation bar on Blood Pressure page
+2026-01-29 10:04:49 INFO  TC004_BloodPressurePageValidationTest:45 - Top navigation bar is present on Blood Pressure page
+2026-01-29 10:04:54 INFO  TC004_BloodPressurePageValidationTest:111 - Navigating to Heart Pulse section from Blood Pressure/Home
+2026-01-29 10:04:55 INFO  TC004_BloodPressurePageValidationTest:114 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 10:04:55 INFO  TC004_BloodPressurePageValidationTest:116 - Successfully navigated to Heart Pulse section
+2026-01-29 10:04:59 INFO  TC004_BloodPressurePageValidationTest:55 - Validating the main heading on Blood Pressure page
+2026-01-29 10:04:59 INFO  TC004_BloodPressurePageValidationTest:57 - Main heading is present on Blood Pressure page
+2026-01-29 10:05:05 INFO  TC004_BloodPressurePageValidationTest:126 - Navigating to Age Factor section from Blood Pressure/Heart Pulse
+2026-01-29 10:05:05 INFO  TC004_BloodPressurePageValidationTest:129 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 10:05:05 INFO  TC004_BloodPressurePageValidationTest:131 - Successfully navigated to Age Factor section
+2026-01-29 10:05:11 INFO  TC004_BloodPressurePageValidationTest:67 - Validating the informational content/description on Blood Pressure page
+2026-01-29 10:05:11 INFO  TC004_BloodPressurePageValidationTest:69 - Informational content is present on Blood Pressure page
+2026-01-29 10:05:11 INFO  TC004_BloodPressurePageValidationTest:74 - **** Finished TC006_BloodPressurePageValidationTest ****
+2026-01-29 10:05:17 INFO  TC004_BloodPressurePageValidationTest:141 - Navigating to Team Details section
+2026-01-29 10:05:17 INFO  TC004_BloodPressurePageValidationTest:144 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 10:05:17 INFO  TC004_BloodPressurePageValidationTest:146 - Successfully navigated to Team Details section
+2026-01-29 10:05:17 INFO  TC004_BloodPressurePageValidationTest:151 - **** Finished TC007_BloodPressureFunctionalityTest ****
+2026-01-29 10:05:22 INFO  TC005_AgeFactorPageValidation:26 - **** Started TC008_AgeFactorPageValidation ****
+2026-01-29 10:05:22 INFO  TC005_AgeFactorPageValidation:28 - Navigating to Age Factor section via top navigation
+2026-01-29 10:05:22 INFO  TC005_AgeFactorPageValidation:31 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 10:05:22 INFO  TC005_AgeFactorPageValidation:33 - Successfully navigated to Age Factor section
+2026-01-29 10:05:28 INFO  TC005_AgeFactorPageValidation:96 - Navigating to Home section from Age Factor page
+2026-01-29 10:05:29 INFO  TC005_AgeFactorPageValidation:99 - Current URL after navigating to Home: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 10:05:29 INFO  TC005_AgeFactorPageValidation:101 - Successfully navigated to Home section
+2026-01-29 10:05:34 INFO  TC005_AgeFactorPageValidation:43 - Validating the presence of the top navigation bar on Age Factor page
+2026-01-29 10:05:34 INFO  TC005_AgeFactorPageValidation:45 - Top navigation bar is present on Age Factor page
+2026-01-29 10:05:39 INFO  TC005_AgeFactorPageValidation:111 - Navigating to Heart Pulse section from Age Factor/Home
+2026-01-29 10:05:39 INFO  TC005_AgeFactorPageValidation:114 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 10:05:39 INFO  TC005_AgeFactorPageValidation:116 - Successfully navigated to Heart Pulse section
+2026-01-29 10:05:45 INFO  TC005_AgeFactorPageValidation:55 - Validating the main heading on Age Factor page
+2026-01-29 10:05:45 INFO  TC005_AgeFactorPageValidation:57 - Main heading is present on Age Factor page
+2026-01-29 10:05:52 INFO  TC005_AgeFactorPageValidation:126 - Navigating to Blood Pressure section from Age Factor/Heart Pulse
+2026-01-29 10:05:52 INFO  TC005_AgeFactorPageValidation:129 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 10:05:52 INFO  TC005_AgeFactorPageValidation:131 - Successfully navigated to Blood Pressure section
+2026-01-29 10:05:57 INFO  TC005_AgeFactorPageValidation:67 - Validating the informational content/description on Age Factor page
+2026-01-29 10:05:58 INFO  TC005_AgeFactorPageValidation:69 - Informational content is present on Age Factor page
+2026-01-29 10:05:58 INFO  TC005_AgeFactorPageValidation:74 - **** Finished TC008_AgeFactorPageValidation ****
+2026-01-29 10:06:03 INFO  TC005_AgeFactorPageValidation:141 - Navigating to Team Details section from Age Factor
+2026-01-29 10:06:03 INFO  TC005_AgeFactorPageValidation:144 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 10:06:03 INFO  TC005_AgeFactorPageValidation:146 - Successfully navigated to Team Details section
+2026-01-29 10:06:03 INFO  TC005_AgeFactorPageValidation:151 - **** Finished TC009_AgeFactorPageFunctionalityValidation ****
+2026-01-29 10:06:09 INFO  TC006_TeamDetailsPageValidation:26 - **** Started TC010_TeamDetailsPageValidation ****
+2026-01-29 10:06:09 INFO  TC006_TeamDetailsPageValidation:28 - Navigating to Team Details section via top navigation
+2026-01-29 10:06:09 INFO  TC006_TeamDetailsPageValidation:31 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 10:06:09 INFO  TC006_TeamDetailsPageValidation:33 - Successfully navigated to Team Details section
+2026-01-29 10:06:15 INFO  TC006_TeamDetailsPageValidation:96 - Navigating to Home section from Team Details page
+2026-01-29 10:06:15 INFO  TC006_TeamDetailsPageValidation:99 - Current URL after navigating to Home: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 10:06:15 INFO  TC006_TeamDetailsPageValidation:101 - Successfully navigated to Home section
+2026-01-29 10:06:22 INFO  TC006_TeamDetailsPageValidation:43 - Validating the presence of the top navigation bar on Team Details page
+2026-01-29 10:06:22 INFO  TC006_TeamDetailsPageValidation:45 - Top navigation bar is present on Team Details page
+2026-01-29 10:06:28 INFO  TC006_TeamDetailsPageValidation:111 - Navigating to Blood Pressure section from Team Details/Home
+2026-01-29 10:06:28 INFO  TC006_TeamDetailsPageValidation:114 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 10:06:28 INFO  TC006_TeamDetailsPageValidation:116 - Successfully navigated to Blood Pressure section
+2026-01-29 10:06:34 INFO  TC006_TeamDetailsPageValidation:55 - Validating the main heading on Team Details page
+2026-01-29 10:06:34 INFO  TC006_TeamDetailsPageValidation:57 - Main heading is present on Team Details page
+2026-01-29 10:06:39 INFO  TC006_TeamDetailsPageValidation:126 - Navigating to Heart Pulse section from Team Details/Blood Pressure
+2026-01-29 10:06:39 INFO  TC006_TeamDetailsPageValidation:129 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 10:06:39 INFO  TC006_TeamDetailsPageValidation:131 - Successfully navigated to Heart Pulse section
+2026-01-29 10:06:45 INFO  TC006_TeamDetailsPageValidation:67 - Validating that team member details are displayed on Team Details page
+2026-01-29 10:06:45 INFO  TC006_TeamDetailsPageValidation:69 - Team details are displayed on Team Details page
+2026-01-29 10:06:45 INFO  TC006_TeamDetailsPageValidation:74 - **** Finished TC010_TeamDetailsPageValidation ****
+2026-01-29 10:06:51 INFO  TC006_TeamDetailsPageValidation:141 - Navigating to Age Factor section from Team Details/Heart Pulse
+2026-01-29 10:06:51 INFO  TC006_TeamDetailsPageValidation:144 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 10:06:51 INFO  TC006_TeamDetailsPageValidation:146 - Successfully navigated to Age Factor section
+2026-01-29 10:06:51 INFO  TC006_TeamDetailsPageValidation:151 - **** Finished TC011_TeamDetailsFunctionalityValidation ****
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 0 | Pulse: 60 | BP: 70/31 | Type: Negative | Expected: Positive
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 0
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 70/31
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:06:58 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:07:04 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:07:04 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 1 | Pulse: 72 | BP: 120/80 | Type: Positive | Expected: Positive
+2026-01-29 10:07:04 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 1
+2026-01-29 10:07:04 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 10:07:04 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/80
+2026-01-29 10:07:04 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:07:05 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:07:08 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:07:08 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:07:08 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:07:08 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 10:07:08 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 10:07:08 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 10:07:13 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:07:13 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 69.5 | Pulse: 25 | BP: 160/91 | Type: Negative | Expected: Negative
+2026-01-29 10:07:13 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 69.5
+2026-01-29 10:07:13 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 25
+2026-01-29 10:07:13 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/91
+2026-01-29 10:07:14 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:07:14 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:07:17 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:07:17 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:07:17 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:07:17 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 10:07:17 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 10:07:17 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 10:07:23 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:07:23 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: -20 | Pulse: 26 | BP: 170/90 | Type: Negative | Expected: Positive
+2026-01-29 10:07:23 INFO  TC007_CalculatorValidationTest:96 - Entering Age: -20
+2026-01-29 10:07:23 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 26
+2026-01-29 10:07:23 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 170/90
+2026-01-29 10:07:23 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:07:24 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:07:24 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:07:24 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 130 | Pulse: 27 | BP: 140/60 | Type: Negative | Expected: Positive
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 130
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 27
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/60
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:07:30 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:07:36 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:07:36 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: abc | Pulse: 85 | BP: 135/70 | Type: Negative | Expected: Positive
+2026-01-29 10:07:36 INFO  TC007_CalculatorValidationTest:96 - Entering Age: abc
+2026-01-29 10:07:36 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 85
+2026-01-29 10:07:37 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 135/70
+2026-01-29 10:07:37 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:07:37 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:07:37 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:07:37 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:07:43 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:07:43 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: 60 | BP: 160/70 | Type: Positive | Expected: Positive
+2026-01-29 10:07:43 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 10:07:43 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 10:07:43 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/70
+2026-01-29 10:07:43 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:07:44 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:07:47 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:07:47 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:07:47 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:07:47 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 10:07:47 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 10:07:47 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 10:07:53 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:07:53 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: -25 | BP: 165/75 | Type: Negative | Expected: Negative
+2026-01-29 10:07:53 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 10:07:53 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: -25
+2026-01-29 10:07:53 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 165/75
+2026-01-29 10:07:54 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:07:54 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:07:57 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:07:57 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:07:57 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:07:57 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 10:07:57 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 10:07:57 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 45 | Pulse: abc | BP: 130/85 | Type: Negative | Expected: Positive
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 45
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: abc
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 130/85
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:08:04 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:08:10 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:08:10 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 69.5 | BP: 125/82 | Type: Negative | Expected: Negative
+2026-01-29 10:08:10 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 10:08:10 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 69.5
+2026-01-29 10:08:10 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/82
+2026-01-29 10:08:10 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:08:11 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:08:14 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:08:14 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:08:14 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:08:14 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 10:08:14 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 10:08:14 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 10:08:20 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:08:20 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 70 | BP: 140/70 | Type: Positive | Expected: Positive
+2026-01-29 10:08:20 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 10:08:20 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 10:08:20 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/70
+2026-01-29 10:08:20 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:08:20 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:08:23 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:08:23 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:08:23 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:08:23 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 10:08:23 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 10:08:23 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 10:08:29 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:08:29 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 0 | BP: 145/70 | Type: Negative | Expected: Negative
+2026-01-29 10:08:29 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 10:08:29 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 0
+2026-01-29 10:08:29 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 145/70
+2026-01-29 10:08:29 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:08:29 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:08:32 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:08:32 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:08:32 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:08:32 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 10:08:32 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 10:08:32 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 10:08:38 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:08:38 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 9000 | BP: 140/60 | Type: Negative | Expected: Negative
+2026-01-29 10:08:38 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 10:08:38 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 9000
+2026-01-29 10:08:38 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/60
+2026-01-29 10:08:38 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:08:38 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:08:41 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:08:41 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:08:41 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:08:41 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 10:08:41 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 10:08:41 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 10:08:47 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:08:47 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 30 | Pulse: 70 | BP: 140/70 | Type: Positive | Expected: Positive
+2026-01-29 10:08:47 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 30
+2026-01-29 10:08:47 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 10:08:47 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/70
+2026-01-29 10:08:47 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:08:47 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:08:50 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:08:50 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:08:50 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:08:50 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 10:08:50 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 10:08:50 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 10:08:55 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:08:55 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 29 | Pulse: 70 | BP: 120/Eighty | Type: Negative | Expected: Positive
+2026-01-29 10:08:55 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 29
+2026-01-29 10:08:55 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 10:08:55 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/Eighty
+2026-01-29 10:08:56 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:08:56 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:08:56 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:08:56 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 10 | Pulse: 62 | BP: One hundred and twenty /200 | Type: Negative | Expected: Positive
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 10
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 62
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: One hundred and twenty /200
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:09:01 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 18 | Pulse: 72 | BP: 135.5/65 | Type: Negative | Expected: Positive
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 18
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 135.5/65
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:09:06 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:09:11 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:09:11 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 18 | Pulse: 72 | BP: 155/62.7 | Type: Negative | Expected: Positive
+2026-01-29 10:09:11 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 18
+2026-01-29 10:09:11 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 10:09:11 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 155/62.7
+2026-01-29 10:09:12 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:09:12 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:09:12 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:09:12 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:09:16 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:09:16 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 19 | Pulse: 82 | BP: 0/0 | Type: Negative | Expected: Negative
+2026-01-29 10:09:16 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 19
+2026-01-29 10:09:17 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 82
+2026-01-29 10:09:17 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 0/0
+2026-01-29 10:09:17 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:09:17 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:09:20 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:09:20 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:09:20 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:09:20 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 10:09:20 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 10:09:20 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 10:09:27 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:09:27 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: 72 | BP: 125-82 | Type: Negative | Expected: Positive
+2026-01-29 10:09:27 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 10:09:27 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 10:09:27 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125-82
+2026-01-29 10:09:28 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:09:28 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:09:28 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:09:28 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 27 | Pulse: 67 | BP: /85 | Type: Negative | Expected: Positive
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 27
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 67
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: /85
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:09:36 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:09:43 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:09:43 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 27 | Pulse: 67 | BP: 125/ | Type: Negative | Expected: Positive
+2026-01-29 10:09:43 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 27
+2026-01-29 10:09:43 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 67
+2026-01-29 10:09:43 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/
+2026-01-29 10:09:43 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:09:44 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:09:44 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:09:44 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:09:49 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:09:49 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 37 | Pulse: 77 | BP: 125/82 | Type: Positive | Expected: Positive
+2026-01-29 10:09:49 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 37
+2026-01-29 10:09:50 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 77
+2026-01-29 10:09:50 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/82
+2026-01-29 10:09:50 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:09:51 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:09:54 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 10:09:54 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 10:09:54 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:09:54 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 10:09:54 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 10:09:54 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 10:10:00 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 10:10:00 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 37 | Pulse: 77 | BP: 136 | Type: Negative | Expected: Positive
+2026-01-29 10:10:00 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 37
+2026-01-29 10:10:01 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 77
+2026-01-29 10:10:01 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 136
+2026-01-29 10:10:01 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 10:10:01 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 10:10:01 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 10:10:01 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 10:10:08 INFO  TC007_CalculatorValidationTest:28 - **** Started TC012_CalculatorValidationTest ****
+2026-01-29 10:10:08 INFO  TC007_CalculatorValidationTest:30 - Validating that the calculator form heading is present
+2026-01-29 10:10:08 INFO  TC007_CalculatorValidationTest:32 - Calculator form heading is present
+2026-01-29 10:10:14 INFO  TC007_CalculatorValidationTest:42 - Validating that the Age field is present in the calculator form
+2026-01-29 10:10:14 INFO  TC007_CalculatorValidationTest:44 - Age field is present
+2026-01-29 10:10:20 INFO  TC007_CalculatorValidationTest:54 - Validating that the Pulse Rate field is present in the calculator form
+2026-01-29 10:10:20 INFO  TC007_CalculatorValidationTest:56 - Pulse Rate field is present
+2026-01-29 10:10:27 INFO  TC007_CalculatorValidationTest:66 - Validating that the Blood Pressure field is present in the calculator form
+2026-01-29 10:10:27 INFO  TC007_CalculatorValidationTest:68 - Blood Pressure field is present
+2026-01-29 10:10:33 INFO  TC007_CalculatorValidationTest:78 - Validating that the Calculate button is present and clickable
+2026-01-29 10:10:33 INFO  TC007_CalculatorValidationTest:80 - Calculate button is present and clickable
+2026-01-29 10:10:33 INFO  TC007_CalculatorValidationTest:85 - **** Finished TC012_CalculatorValidationTest ****
+2026-01-29 10:10:39 INFO  TC008_ResultsPageValidationTest:27 - **** initPages: starting page object initialization ****
+2026-01-29 10:10:39 INFO  TC008_ResultsPageValidationTest:32 - initPages: TopNavigation, ResultPage, CalculatorForm initialized
+2026-01-29 10:10:39 INFO  TC008_ResultsPageValidationTest:37 - **** Started TC014_ResultsPageUITest ****
+2026-01-29 10:10:39 INFO  TC008_ResultsPageValidationTest:39 - Entering valid inputs into Calculator Form
+2026-01-29 10:10:39 INFO  TC008_ResultsPageValidationTest:40 - Entering Age: 20
+2026-01-29 10:10:39 INFO  TC008_ResultsPageValidationTest:43 - Entering Pulse Rate: 60
+2026-01-29 10:10:39 INFO  TC008_ResultsPageValidationTest:46 - Entering Blood Pressure: 120/80
+2026-01-29 10:10:39 INFO  TC008_ResultsPageValidationTest:49 - Clicking Calculate to navigate to Result page
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:53 - Current URL after clicking Calculate: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:56 - Validating Result Page UI elements
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:59 - Logo is visible
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:62 - Logo text is visible
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:65 - Result box is visible
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:68 - Heading is visible
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:71 - Result is displayed
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:74 - Feedback box is present
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:83 - resultPageUICheck: URL before navigate().back(): https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:90 - resultPageUICheck: URL after navigate().back(): https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:10:40 INFO  TC008_ResultsPageValidationTest:94 - **** Finished TC014_ResultsPageUITest ****
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:27 - **** initPages: starting page object initialization ****
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:32 - initPages: TopNavigation, ResultPage, CalculatorForm initialized
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:100 - **** Started TC015_ResultPageFunctionalityTest :: resultPageCheck iteration ****
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:101 - Input dataset => Age: 30 | Pulse: 70 | BP: 120/30
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:105 - Entering Age: 30
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:109 - Entering Pulse Rate: 70
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:112 - Entering Blood Pressure: 120/30
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:115 - Clicking Calculate to navigate to Result page
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:119 - Current URL after Calculate: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:122 - Validating redirection to Result page: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:131 - Soft assertions passed for this resultPageCheck iteration
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:138 - resultPageCheck: URL before navigate().back(): https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:145 - resultPageCheck: URL after navigate().back(): https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:10:47 INFO  TC008_ResultsPageValidationTest:149 - **** Finished TC015_ResultPageFunctionalityTest :: resultPageCheck iteration ****
+2026-01-29 10:10:53 INFO  TC008_ResultsPageValidationTest:27 - **** initPages: starting page object initialization ****
+2026-01-29 10:10:53 INFO  TC008_ResultsPageValidationTest:32 - initPages: TopNavigation, ResultPage, CalculatorForm initialized
+2026-01-29 10:10:53 INFO  TC008_ResultsPageValidationTest:156 - **** TC015 :: isScrollable validation started ****
+2026-01-29 10:10:54 INFO  TC008_ResultsPageValidationTest:161 - Inputs entered for isScrollable test
+2026-01-29 10:10:54 INFO  TC008_ResultsPageValidationTest:164 - Located feedback textarea by id=feedback
+2026-01-29 10:10:54 INFO  TC008_ResultsPageValidationTest:170 - Textarea scrollHeight: 184, clientHeight: 76
+2026-01-29 10:10:54 INFO  TC008_ResultsPageValidationTest:174 - Textarea is scrollable as expected
+2026-01-29 10:10:54 INFO  TC008_ResultsPageValidationTest:189 - Soft assertions passed for isScrollable
+2026-01-29 10:10:54 INFO  TC008_ResultsPageValidationTest:196 - isScrollable: URL before navigate().back(): https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:10:54 INFO  TC008_ResultsPageValidationTest:203 - isScrollable: URL after navigate().back(): https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:10:54 INFO  TC008_ResultsPageValidationTest:207 - **** TC015 :: isScrollable validation finished ****
+2026-01-29 10:11:00 INFO  TC008_ResultsPageValidationTest:27 - **** initPages: starting page object initialization ****
+2026-01-29 10:11:00 INFO  TC008_ResultsPageValidationTest:32 - initPages: TopNavigation, ResultPage, CalculatorForm initialized
+2026-01-29 10:11:00 INFO  TC008_ResultsPageValidationTest:214 - **** TC015 :: isResizable validation started ****
+2026-01-29 10:11:01 INFO  TC008_ResultsPageValidationTest:219 - Inputs entered for isResizable test
+2026-01-29 10:11:01 INFO  TC008_ResultsPageValidationTest:222 - Located feedback textarea by id=feedback
+2026-01-29 10:11:01 INFO  TC008_ResultsPageValidationTest:225 - Textarea CSS 'resize' value: vertical
+2026-01-29 10:11:01 INFO  TC008_ResultsPageValidationTest:229 - Textarea is resizable as expected
+2026-01-29 10:11:01 INFO  TC008_ResultsPageValidationTest:244 - Soft assertions passed for isResizable
+2026-01-29 10:11:01 INFO  TC008_ResultsPageValidationTest:251 - isResizable: URL before navigate().back(): https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 10:11:01 INFO  TC008_ResultsPageValidationTest:258 - isResizable: URL after navigate().back(): https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:11:01 INFO  TC008_ResultsPageValidationTest:262 - **** TC015 :: isResizable validation finished ****
+2026-01-29 10:11:51 INFO  TC001_URL_Validation:29 - **** Starting TC001_URL_Validation ****
+2026-01-29 10:11:51 INFO  TC001_URL_Validation:31 - Navigating to the configured application URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:11:51 INFO  TC001_URL_Validation:35 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:11:51 INFO  TC001_URL_Validation:38 - Successfully loaded the exact configured application URL
+2026-01-29 10:11:55 INFO  TC001_URL_Validation:50 - Validating that the homepage is loaded and key UI elements are present
+2026-01-29 10:11:56 INFO  TC001_URL_Validation:53 - Homepage is loaded successfully with navbar, left image, and calculator fields
+2026-01-29 10:11:56 INFO  TC001_URL_Validation:58 - **** Finished TC001_URL_Validation ****
+2026-01-29 10:12:00 INFO  TC002_HomePageValidationTest:26 - **** Started TC002_HomePageValidationTest ****
+2026-01-29 10:12:00 INFO  TC002_HomePageValidationTest:28 - Navigating to homepage
+2026-01-29 10:12:00 INFO  TC002_HomePageValidationTest:32 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 10:12:00 INFO  TC002_HomePageValidationTest:34 - Successfully navigated to homepage
+2026-01-29 10:12:05 INFO  TC002_HomePageValidationTest:110 - Navigating to Heart Pulse page from Home
+2026-01-29 10:12:05 INFO  TC002_HomePageValidationTest:113 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 10:12:05 INFO  TC002_HomePageValidationTest:115 - Successfully navigated to Heart Pulse section
+2026-01-29 10:12:10 INFO  TC002_HomePageValidationTest:44 - Validating the image in the left frame on Home page
+2026-01-29 10:12:10 INFO  TC002_HomePageValidationTest:46 - Left image is present
+2026-01-29 10:12:14 INFO  TC002_HomePageValidationTest:125 - Navigating to Blood Pressure page from Home
+2026-01-29 10:12:14 INFO  TC002_HomePageValidationTest:128 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 10:12:14 INFO  TC002_HomePageValidationTest:130 - Successfully navigated to Blood Pressure section
+2026-01-29 10:12:19 INFO  TC002_HomePageValidationTest:56 - Validating the calculator form heading on Home page
+2026-01-29 10:12:19 INFO  TC002_HomePageValidationTest:58 - Form heading is present
+2026-01-29 10:12:23 INFO  TC002_HomePageValidationTest:140 - Navigating to Age Factor page from Home
+2026-01-29 10:12:23 INFO  TC002_HomePageValidationTest:143 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 10:12:23 INFO  TC002_HomePageValidationTest:145 - Successfully navigated to Age Factor section
+2026-01-29 10:12:28 INFO  TC002_HomePageValidationTest:68 - Validating the fields in the calculator form on Home page
+2026-01-29 10:12:28 INFO  TC002_HomePageValidationTest:70 - All required calculator form fields are present
+2026-01-29 10:14:06 INFO  TC001_URL_Validation:29 - **** Starting TC001_URL_Validation ****
+2026-01-29 10:14:06 INFO  TC001_URL_Validation:31 - Navigating to the configured application URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:14:06 INFO  TC001_URL_Validation:35 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:14:06 INFO  TC001_URL_Validation:38 - Successfully loaded the exact configured application URL
+2026-01-29 10:14:12 INFO  TC001_URL_Validation:50 - Validating that the homepage is loaded and key UI elements are present
+2026-01-29 10:14:12 INFO  TC001_URL_Validation:53 - Homepage is loaded successfully with navbar, left image, and calculator fields
+2026-01-29 10:14:12 INFO  TC001_URL_Validation:58 - **** Finished TC001_URL_Validation ****
+2026-01-29 10:49:28 INFO  TC001_URL_Validation:29 - **** Starting TC001_URL_Validation ****
+2026-01-29 10:49:28 INFO  TC001_URL_Validation:31 - Navigating to the configured application URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:49:28 INFO  TC001_URL_Validation:35 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 10:49:28 INFO  TC001_URL_Validation:38 - Successfully loaded the exact configured application URL
+2026-01-29 14:29:06 INFO  TC001_URL_Validation:29 - **** Starting TC001_URL_Validation ****
+2026-01-29 14:29:06 INFO  TC001_URL_Validation:31 - Navigating to the configured application URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 14:29:06 INFO  TC001_URL_Validation:35 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 14:29:06 INFO  TC001_URL_Validation:38 - Successfully loaded the exact configured application URL
+2026-01-29 14:29:14 INFO  TC001_URL_Validation:50 - Validating that the homepage is loaded and key UI elements are present
+2026-01-29 14:29:14 INFO  TC001_URL_Validation:53 - Homepage is loaded successfully with navbar, left image, and calculator fields
+2026-01-29 14:29:14 INFO  TC001_URL_Validation:58 - **** Finished TC001_URL_Validation ****
+2026-01-29 14:29:23 INFO  TC002_HomePageValidationTest:26 - **** Started TC002_HomePageValidationTest ****
+2026-01-29 14:29:23 INFO  TC002_HomePageValidationTest:28 - Navigating to homepage
+2026-01-29 14:29:23 INFO  TC002_HomePageValidationTest:32 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 14:29:23 INFO  TC002_HomePageValidationTest:34 - Successfully navigated to homepage
+2026-01-29 16:54:41 INFO  TC001_URL_Validation:29 - **** Starting TC001_URL_Validation ****
+2026-01-29 16:54:41 INFO  TC001_URL_Validation:31 - Navigating to the configured application URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 16:54:41 INFO  TC001_URL_Validation:35 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/
+2026-01-29 16:54:41 INFO  TC001_URL_Validation:38 - Successfully loaded the exact configured application URL
+2026-01-29 16:54:49 INFO  TC001_URL_Validation:50 - Validating that the homepage is loaded and key UI elements are present
+2026-01-29 16:54:49 INFO  TC001_URL_Validation:53 - Homepage is loaded successfully with navbar, left image, and calculator fields
+2026-01-29 16:54:49 INFO  TC001_URL_Validation:58 - **** Finished TC001_URL_Validation ****
+2026-01-29 16:54:58 INFO  TC002_HomePageValidationTest:26 - **** Started TC002_HomePageValidationTest ****
+2026-01-29 16:54:58 INFO  TC002_HomePageValidationTest:28 - Navigating to homepage
+2026-01-29 16:54:59 INFO  TC002_HomePageValidationTest:32 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 16:54:59 INFO  TC002_HomePageValidationTest:34 - Successfully navigated to homepage
+2026-01-29 16:55:09 INFO  TC002_HomePageValidationTest:110 - Navigating to Heart Pulse page from Home
+2026-01-29 16:55:10 INFO  TC002_HomePageValidationTest:113 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 16:55:10 INFO  TC002_HomePageValidationTest:115 - Successfully navigated to Heart Pulse section
+2026-01-29 16:55:19 INFO  TC002_HomePageValidationTest:44 - Validating the image in the left frame on Home page
+2026-01-29 16:55:19 INFO  TC002_HomePageValidationTest:46 - Left image is present
+2026-01-29 16:55:29 INFO  TC002_HomePageValidationTest:125 - Navigating to Blood Pressure page from Home
+2026-01-29 16:55:29 INFO  TC002_HomePageValidationTest:128 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 16:55:29 INFO  TC002_HomePageValidationTest:130 - Successfully navigated to Blood Pressure section
+2026-01-29 16:55:38 INFO  TC002_HomePageValidationTest:56 - Validating the calculator form heading on Home page
+2026-01-29 16:55:38 INFO  TC002_HomePageValidationTest:58 - Form heading is present
+2026-01-29 16:55:47 INFO  TC002_HomePageValidationTest:140 - Navigating to Age Factor page from Home
+2026-01-29 16:55:48 INFO  TC002_HomePageValidationTest:143 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 16:55:48 INFO  TC002_HomePageValidationTest:145 - Successfully navigated to Age Factor section
+2026-01-29 16:55:56 INFO  TC002_HomePageValidationTest:68 - Validating the fields in the calculator form on Home page
+2026-01-29 16:55:56 INFO  TC002_HomePageValidationTest:70 - All required calculator form fields are present
+2026-01-29 16:56:05 INFO  TC002_HomePageValidationTest:155 - Navigating to Team Details page from Home
+2026-01-29 16:56:05 INFO  TC002_HomePageValidationTest:158 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 16:56:05 INFO  TC002_HomePageValidationTest:160 - Successfully navigated to Team Details section
+2026-01-29 16:56:13 INFO  TC002_HomePageValidationTest:80 - Validating the presence of the top navigation bar on Home page
+2026-01-29 16:56:14 INFO  TC002_HomePageValidationTest:82 - Top navigation bar is present
+2026-01-29 16:56:14 INFO  TC002_HomePageValidationTest:87 - **** Finished TC002_HomePageValidationTest ****
+2026-01-29 16:56:23 INFO  TC002_HomePageValidationTest:170 - Navigating to Home page via logo text
+2026-01-29 16:56:23 INFO  TC002_HomePageValidationTest:173 - Current URL after navigating via logo text: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 16:56:23 INFO  TC002_HomePageValidationTest:175 - Successfully navigated to Home via logo text
+2026-01-29 16:56:23 INFO  TC002_HomePageValidationTest:180 - **** Finished TC003_HomePageFunctionalityTest ****
+2026-01-29 16:56:32 INFO  TC003_HeartPulsePageValidationTest:24 - **** Started TC004_HeartPulsePageValidationTest ****
+2026-01-29 16:56:32 INFO  TC003_HeartPulsePageValidationTest:26 - Navigating to Heart Pulse section
+2026-01-29 16:56:33 INFO  TC003_HeartPulsePageValidationTest:29 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 16:56:33 INFO  TC003_HeartPulsePageValidationTest:31 - Successfully navigated to Heart Pulse section
+2026-01-29 16:56:42 INFO  TC003_HeartPulsePageValidationTest:118 - Navigating to Home section from Heart Pulse page
+2026-01-29 16:56:42 INFO  TC003_HeartPulsePageValidationTest:121 - Current URL after navigating to Home: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 16:56:42 INFO  TC003_HeartPulsePageValidationTest:123 - Successfully navigated to Home section
+2026-01-29 16:56:51 INFO  TC003_HeartPulsePageValidationTest:41 - Validating the presence of top navigation bar on Heart Pulse page
+2026-01-29 16:56:52 INFO  TC003_HeartPulsePageValidationTest:43 - Top navigation bar is present
+2026-01-29 16:57:00 INFO  TC003_HeartPulsePageValidationTest:133 - Navigating to Blood Pressure section from Heart Pulse/Home
+2026-01-29 16:57:01 INFO  TC003_HeartPulsePageValidationTest:136 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 16:57:01 INFO  TC003_HeartPulsePageValidationTest:138 - Successfully navigated to Blood Pressure section
+2026-01-29 16:57:10 INFO  TC003_HeartPulsePageValidationTest:53 - Validating the main heading on Heart Pulse page
+2026-01-29 16:57:10 INFO  TC003_HeartPulsePageValidationTest:55 - Main heading is present
+2026-01-29 16:57:19 INFO  TC003_HeartPulsePageValidationTest:148 - Navigating to Age Factor section
+2026-01-29 16:57:19 INFO  TC003_HeartPulsePageValidationTest:151 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 16:57:19 INFO  TC003_HeartPulsePageValidationTest:153 - Successfully navigated to Age Factor section
+2026-01-29 16:57:29 INFO  TC003_HeartPulsePageValidationTest:65 - Validating the sub-heading on Heart Pulse page
+2026-01-29 16:57:29 INFO  TC003_HeartPulsePageValidationTest:67 - Sub-heading is present
+2026-01-29 16:57:38 INFO  TC003_HeartPulsePageValidationTest:163 - Navigating to Team Details section
+2026-01-29 16:57:38 INFO  TC003_HeartPulsePageValidationTest:166 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 16:57:38 INFO  TC003_HeartPulsePageValidationTest:168 - Successfully navigated to Team Details section
+2026-01-29 16:57:38 INFO  TC003_HeartPulsePageValidationTest:173 - **** Finished TC005_HeartPulseFunctionalityTest ****
+2026-01-29 16:57:47 INFO  TC003_HeartPulsePageValidationTest:77 - Validating the informational text/description on Heart Pulse page
+2026-01-29 16:57:47 INFO  TC003_HeartPulsePageValidationTest:79 - Informational text is present
+2026-01-29 16:57:55 INFO  TC003_HeartPulsePageValidationTest:89 - Validating the pulse rate table on Heart Pulse page
+2026-01-29 16:57:55 INFO  TC003_HeartPulsePageValidationTest:91 - Pulse rate table is present
+2026-01-29 16:57:55 INFO  TC003_HeartPulsePageValidationTest:96 - **** Finished TC004_HeartPulsePageValidationTest ****
+2026-01-29 16:58:04 INFO  TC004_BloodPressurePageValidationTest:26 - **** Started TC006_BloodPressurePageValidationTest ****
+2026-01-29 16:58:04 INFO  TC004_BloodPressurePageValidationTest:28 - Navigating to Blood Pressure section via top navigation
+2026-01-29 16:58:04 INFO  TC004_BloodPressurePageValidationTest:31 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 16:58:04 INFO  TC004_BloodPressurePageValidationTest:33 - Successfully navigated to Blood Pressure section
+2026-01-29 16:58:13 INFO  TC004_BloodPressurePageValidationTest:96 - Navigating to Home section from Blood Pressure page
+2026-01-29 16:58:13 INFO  TC004_BloodPressurePageValidationTest:99 - Current URL after navigating to Home: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 16:58:13 INFO  TC004_BloodPressurePageValidationTest:101 - Successfully navigated to Home section
+2026-01-29 16:58:22 INFO  TC004_BloodPressurePageValidationTest:43 - Validating the presence of the top navigation bar on Blood Pressure page
+2026-01-29 16:58:23 INFO  TC004_BloodPressurePageValidationTest:45 - Top navigation bar is present on Blood Pressure page
+2026-01-29 16:58:33 INFO  TC004_BloodPressurePageValidationTest:111 - Navigating to Heart Pulse section from Blood Pressure/Home
+2026-01-29 16:58:34 INFO  TC004_BloodPressurePageValidationTest:114 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 16:58:34 INFO  TC004_BloodPressurePageValidationTest:116 - Successfully navigated to Heart Pulse section
+2026-01-29 16:58:44 INFO  TC004_BloodPressurePageValidationTest:55 - Validating the main heading on Blood Pressure page
+2026-01-29 16:58:44 INFO  TC004_BloodPressurePageValidationTest:57 - Main heading is present on Blood Pressure page
+2026-01-29 16:58:53 INFO  TC004_BloodPressurePageValidationTest:126 - Navigating to Age Factor section from Blood Pressure/Heart Pulse
+2026-01-29 16:58:54 INFO  TC004_BloodPressurePageValidationTest:129 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 16:58:54 INFO  TC004_BloodPressurePageValidationTest:131 - Successfully navigated to Age Factor section
+2026-01-29 16:59:03 INFO  TC004_BloodPressurePageValidationTest:67 - Validating the informational content/description on Blood Pressure page
+2026-01-29 16:59:03 INFO  TC004_BloodPressurePageValidationTest:69 - Informational content is present on Blood Pressure page
+2026-01-29 16:59:03 INFO  TC004_BloodPressurePageValidationTest:74 - **** Finished TC006_BloodPressurePageValidationTest ****
+2026-01-29 16:59:12 INFO  TC004_BloodPressurePageValidationTest:141 - Navigating to Team Details section
+2026-01-29 16:59:12 INFO  TC004_BloodPressurePageValidationTest:144 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 16:59:12 INFO  TC004_BloodPressurePageValidationTest:146 - Successfully navigated to Team Details section
+2026-01-29 16:59:12 INFO  TC004_BloodPressurePageValidationTest:151 - **** Finished TC007_BloodPressureFunctionalityTest ****
+2026-01-29 16:59:21 INFO  TC005_AgeFactorPageValidation:26 - **** Started TC008_AgeFactorPageValidation ****
+2026-01-29 16:59:21 INFO  TC005_AgeFactorPageValidation:28 - Navigating to Age Factor section via top navigation
+2026-01-29 16:59:21 INFO  TC005_AgeFactorPageValidation:31 - Current URL after navigation: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 16:59:21 INFO  TC005_AgeFactorPageValidation:33 - Successfully navigated to Age Factor section
+2026-01-29 16:59:31 INFO  TC005_AgeFactorPageValidation:96 - Navigating to Home section from Age Factor page
+2026-01-29 16:59:32 INFO  TC005_AgeFactorPageValidation:99 - Current URL after navigating to Home: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 16:59:32 INFO  TC005_AgeFactorPageValidation:101 - Successfully navigated to Home section
+2026-01-29 16:59:42 INFO  TC005_AgeFactorPageValidation:43 - Validating the presence of the top navigation bar on Age Factor page
+2026-01-29 16:59:42 INFO  TC005_AgeFactorPageValidation:45 - Top navigation bar is present on Age Factor page
+2026-01-29 16:59:51 INFO  TC005_AgeFactorPageValidation:111 - Navigating to Heart Pulse section from Age Factor/Home
+2026-01-29 16:59:52 INFO  TC005_AgeFactorPageValidation:114 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 16:59:52 INFO  TC005_AgeFactorPageValidation:116 - Successfully navigated to Heart Pulse section
+2026-01-29 17:00:01 INFO  TC005_AgeFactorPageValidation:55 - Validating the main heading on Age Factor page
+2026-01-29 17:00:01 INFO  TC005_AgeFactorPageValidation:57 - Main heading is present on Age Factor page
+2026-01-29 17:00:11 INFO  TC005_AgeFactorPageValidation:126 - Navigating to Blood Pressure section from Age Factor/Heart Pulse
+2026-01-29 17:00:11 INFO  TC005_AgeFactorPageValidation:129 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 17:00:11 INFO  TC005_AgeFactorPageValidation:131 - Successfully navigated to Blood Pressure section
+2026-01-29 17:00:21 INFO  TC005_AgeFactorPageValidation:67 - Validating the informational content/description on Age Factor page
+2026-01-29 17:00:21 INFO  TC005_AgeFactorPageValidation:69 - Informational content is present on Age Factor page
+2026-01-29 17:00:21 INFO  TC005_AgeFactorPageValidation:74 - **** Finished TC008_AgeFactorPageValidation ****
+2026-01-29 17:00:30 INFO  TC005_AgeFactorPageValidation:141 - Navigating to Team Details section from Age Factor
+2026-01-29 17:00:31 INFO  TC005_AgeFactorPageValidation:144 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 17:00:31 INFO  TC005_AgeFactorPageValidation:146 - Successfully navigated to Team Details section
+2026-01-29 17:00:31 INFO  TC005_AgeFactorPageValidation:151 - **** Finished TC009_AgeFactorPageFunctionalityValidation ****
+2026-01-29 17:00:41 INFO  TC006_TeamDetailsPageValidation:26 - **** Started TC010_TeamDetailsPageValidation ****
+2026-01-29 17:00:41 INFO  TC006_TeamDetailsPageValidation:28 - Navigating to Team Details section via top navigation
+2026-01-29 17:00:42 INFO  TC006_TeamDetailsPageValidation:31 - Current URL after navigating to Team Details: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#foot
+2026-01-29 17:00:42 INFO  TC006_TeamDetailsPageValidation:33 - Successfully navigated to Team Details section
+2026-01-29 17:00:51 INFO  TC006_TeamDetailsPageValidation:96 - Navigating to Home section from Team Details page
+2026-01-29 17:00:51 INFO  TC006_TeamDetailsPageValidation:99 - Current URL after navigating to Home: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#container
+2026-01-29 17:00:51 INFO  TC006_TeamDetailsPageValidation:101 - Successfully navigated to Home section
+2026-01-29 17:01:00 INFO  TC006_TeamDetailsPageValidation:43 - Validating the presence of the top navigation bar on Team Details page
+2026-01-29 17:01:01 INFO  TC006_TeamDetailsPageValidation:45 - Top navigation bar is present on Team Details page
+2026-01-29 17:01:10 INFO  TC006_TeamDetailsPageValidation:111 - Navigating to Blood Pressure section from Team Details/Home
+2026-01-29 17:01:11 INFO  TC006_TeamDetailsPageValidation:114 - Current URL after navigating to Blood Pressure: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#bloodPressure
+2026-01-29 17:01:11 INFO  TC006_TeamDetailsPageValidation:116 - Successfully navigated to Blood Pressure section
+2026-01-29 17:01:20 INFO  TC006_TeamDetailsPageValidation:55 - Validating the main heading on Team Details page
+2026-01-29 17:01:20 INFO  TC006_TeamDetailsPageValidation:57 - Main heading is present on Team Details page
+2026-01-29 17:01:30 INFO  TC006_TeamDetailsPageValidation:126 - Navigating to Heart Pulse section from Team Details/Blood Pressure
+2026-01-29 17:01:30 INFO  TC006_TeamDetailsPageValidation:129 - Current URL after navigating to Heart Pulse: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#pulseRate
+2026-01-29 17:01:30 INFO  TC006_TeamDetailsPageValidation:131 - Successfully navigated to Heart Pulse section
+2026-01-29 17:01:39 INFO  TC006_TeamDetailsPageValidation:67 - Validating that team member details are displayed on Team Details page
+2026-01-29 17:01:39 INFO  TC006_TeamDetailsPageValidation:69 - Team details are displayed on Team Details page
+2026-01-29 17:01:39 INFO  TC006_TeamDetailsPageValidation:74 - **** Finished TC010_TeamDetailsPageValidation ****
+2026-01-29 17:01:48 INFO  TC006_TeamDetailsPageValidation:141 - Navigating to Age Factor section from Team Details/Heart Pulse
+2026-01-29 17:01:48 INFO  TC006_TeamDetailsPageValidation:144 - Current URL after navigating to Age Factor: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/#ageFactor
+2026-01-29 17:01:48 INFO  TC006_TeamDetailsPageValidation:146 - Successfully navigated to Age Factor section
+2026-01-29 17:01:48 INFO  TC006_TeamDetailsPageValidation:151 - **** Finished TC011_TeamDetailsFunctionalityValidation ****
+2026-01-29 17:01:59 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:01:59 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 0 | Pulse: 60 | BP: 70/31 | Type: Negative | Expected: Positive
+2026-01-29 17:01:59 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 0
+2026-01-29 17:01:59 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 17:02:00 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 70/31
+2026-01-29 17:02:01 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:02:01 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:02:01 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:02:01 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:02:10 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:02:10 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 1 | Pulse: 72 | BP: 120/80 | Type: Positive | Expected: Positive
+2026-01-29 17:02:10 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 1
+2026-01-29 17:02:11 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:02:11 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/80
+2026-01-29 17:02:12 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:02:13 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:02:16 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:02:16 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:02:16 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:02:16 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:02:16 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:02:16 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:02:25 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:02:25 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 69.5 | Pulse: 25 | BP: 160/91 | Type: Negative | Expected: Negative
+2026-01-29 17:02:25 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 69.5
+2026-01-29 17:02:26 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 25
+2026-01-29 17:02:26 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/91
+2026-01-29 17:02:27 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:02:27 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:02:31 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:02:31 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:02:31 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:02:31 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:02:31 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:02:31 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:02:43 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:02:43 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: -20 | Pulse: 26 | BP: 170/90 | Type: Negative | Expected: Positive
+2026-01-29 17:02:43 INFO  TC007_CalculatorValidationTest:96 - Entering Age: -20
+2026-01-29 17:02:43 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 26
+2026-01-29 17:02:43 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 170/90
+2026-01-29 17:02:44 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:02:44 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:02:44 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:02:44 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:02:55 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:02:55 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 130 | Pulse: 27 | BP: 140/60 | Type: Negative | Expected: Positive
+2026-01-29 17:02:55 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 130
+2026-01-29 17:02:55 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 27
+2026-01-29 17:02:56 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/60
+2026-01-29 17:02:56 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:02:57 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:02:57 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:02:57 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:03:08 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:03:08 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: abc | Pulse: 85 | BP: 135/70 | Type: Negative | Expected: Positive
+2026-01-29 17:03:08 INFO  TC007_CalculatorValidationTest:96 - Entering Age: abc
+2026-01-29 17:03:08 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 85
+2026-01-29 17:03:09 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 135/70
+2026-01-29 17:03:09 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:03:10 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:03:10 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:03:10 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:03:19 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:03:19 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: 60 | BP: 160/70 | Type: Positive | Expected: Positive
+2026-01-29 17:03:19 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 17:03:19 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 17:03:20 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/70
+2026-01-29 17:03:20 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:03:21 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:03:24 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:03:24 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:03:24 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:03:24 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:03:24 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:03:24 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:03:36 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:03:36 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: -25 | BP: 165/75 | Type: Negative | Expected: Negative
+2026-01-29 17:03:36 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 17:03:37 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: -25
+2026-01-29 17:03:38 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 165/75
+2026-01-29 17:03:38 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:03:40 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:03:43 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:03:43 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:03:43 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:03:43 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:03:43 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:03:43 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:03:50 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:03:50 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 45 | Pulse: abc | BP: 130/85 | Type: Negative | Expected: Positive
+2026-01-29 17:03:50 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 45
+2026-01-29 17:03:50 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: abc
+2026-01-29 17:03:50 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 130/85
+2026-01-29 17:03:50 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:03:51 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:03:51 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:03:51 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:03:56 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:03:56 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 69.5 | BP: 125/82 | Type: Negative | Expected: Negative
+2026-01-29 17:03:56 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:03:57 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 69.5
+2026-01-29 17:03:57 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/82
+2026-01-29 17:03:57 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:03:58 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:04:01 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:04:01 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:04:01 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:04:01 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:04:01 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:04:01 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:04:08 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:04:08 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 70 | BP: 140/70 | Type: Positive | Expected: Positive
+2026-01-29 17:04:08 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:04:09 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 17:04:09 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/70
+2026-01-29 17:04:09 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:04:10 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:04:13 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:04:13 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:04:13 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:04:13 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:04:13 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:04:13 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:27:21 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:27:21 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 0 | Pulse: 60 | BP: 70/31 | Type: Negative | Expected: Positive
+2026-01-29 17:27:21 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 0
+2026-01-29 17:27:22 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 17:27:22 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 70/31
+2026-01-29 17:27:22 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:27:22 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:27:22 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:27:22 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:27:29 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:27:29 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 1 | Pulse: 72 | BP: 120/80 | Type: Positive | Expected: Positive
+2026-01-29 17:27:29 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 1
+2026-01-29 17:27:29 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:27:29 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/80
+2026-01-29 17:27:29 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:27:30 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:27:33 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:27:33 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:27:34 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:27:34 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:27:34 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:27:34 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:27:40 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:27:40 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 69.5 | Pulse: 25 | BP: 160/91 | Type: Negative | Expected: Negative
+2026-01-29 17:27:40 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 69.5
+2026-01-29 17:27:40 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 25
+2026-01-29 17:27:41 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/91
+2026-01-29 17:27:41 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:27:41 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:27:44 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:27:44 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:27:44 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:27:44 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:27:44 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:27:44 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:27:45 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:27:51 ERROR ExtentReportManager:141 - Error during AI failure analysis: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+	at utils.ExtentReportManager.performAIFailureAnalysis(ExtentReportManager.java:127)
+	at utils.ExtentReportManager.onTestFailure(ExtentReportManager.java:98)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-01-29 17:27:58 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:27:58 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: -20 | Pulse: 26 | BP: 170/90 | Type: Negative | Expected: Positive
+2026-01-29 17:27:58 INFO  TC007_CalculatorValidationTest:96 - Entering Age: -20
+2026-01-29 17:27:59 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 26
+2026-01-29 17:27:59 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 170/90
+2026-01-29 17:27:59 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:28:00 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:28:00 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:28:00 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:28:06 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:28:06 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 130 | Pulse: 27 | BP: 140/60 | Type: Negative | Expected: Positive
+2026-01-29 17:28:06 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 130
+2026-01-29 17:28:06 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 27
+2026-01-29 17:28:06 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/60
+2026-01-29 17:28:07 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:28:07 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:28:07 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:28:07 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:28:13 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:28:13 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: abc | Pulse: 85 | BP: 135/70 | Type: Negative | Expected: Positive
+2026-01-29 17:28:13 INFO  TC007_CalculatorValidationTest:96 - Entering Age: abc
+2026-01-29 17:28:13 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 85
+2026-01-29 17:28:14 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 135/70
+2026-01-29 17:28:14 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:28:14 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:28:14 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:28:14 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:28:20 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:28:20 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: 60 | BP: 160/70 | Type: Positive | Expected: Positive
+2026-01-29 17:28:20 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 17:28:21 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 17:28:21 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/70
+2026-01-29 17:28:21 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:28:21 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:28:24 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:28:24 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:28:24 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:28:24 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:28:24 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:28:24 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:28:31 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:28:31 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: -25 | BP: 165/75 | Type: Negative | Expected: Negative
+2026-01-29 17:28:31 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 17:28:31 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: -25
+2026-01-29 17:28:32 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 165/75
+2026-01-29 17:28:32 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:28:33 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:28:36 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:28:36 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:28:36 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:28:36 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:28:36 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:28:36 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:28:36 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:28:41 ERROR ExtentReportManager:141 - Error during AI failure analysis: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+	at utils.ExtentReportManager.performAIFailureAnalysis(ExtentReportManager.java:127)
+	at utils.ExtentReportManager.onTestFailure(ExtentReportManager.java:98)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-01-29 17:28:49 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:28:49 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 45 | Pulse: abc | BP: 130/85 | Type: Negative | Expected: Positive
+2026-01-29 17:28:49 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 45
+2026-01-29 17:28:49 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: abc
+2026-01-29 17:28:49 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 130/85
+2026-01-29 17:28:50 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:28:50 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:28:50 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:28:50 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:28:56 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:28:56 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 69.5 | BP: 125/82 | Type: Negative | Expected: Negative
+2026-01-29 17:28:56 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:28:56 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 69.5
+2026-01-29 17:28:57 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/82
+2026-01-29 17:28:57 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:28:58 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:29:01 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:29:01 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:29:01 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:29:01 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:29:01 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:29:01 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:29:01 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:29:06 ERROR ExtentReportManager:141 - Error during AI failure analysis: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+	at utils.ExtentReportManager.performAIFailureAnalysis(ExtentReportManager.java:127)
+	at utils.ExtentReportManager.onTestFailure(ExtentReportManager.java:98)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-01-29 17:29:13 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:29:13 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 70 | BP: 140/70 | Type: Positive | Expected: Positive
+2026-01-29 17:29:13 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:29:13 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 17:29:14 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/70
+2026-01-29 17:29:14 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:29:14 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:29:18 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:29:18 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:29:18 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:29:18 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:29:18 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:29:18 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:29:26 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:29:26 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 0 | BP: 145/70 | Type: Negative | Expected: Negative
+2026-01-29 17:29:26 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:29:26 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 0
+2026-01-29 17:29:26 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 145/70
+2026-01-29 17:29:27 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:29:27 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:29:30 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:29:30 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:29:30 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:29:30 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:29:30 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:29:30 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:29:31 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:29:36 ERROR ExtentReportManager:141 - Error during AI failure analysis: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+	at utils.ExtentReportManager.performAIFailureAnalysis(ExtentReportManager.java:127)
+	at utils.ExtentReportManager.onTestFailure(ExtentReportManager.java:98)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-01-29 17:29:43 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:29:43 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 9000 | BP: 140/60 | Type: Negative | Expected: Negative
+2026-01-29 17:29:43 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:29:44 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 9000
+2026-01-29 17:29:44 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/60
+2026-01-29 17:29:44 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:29:45 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:29:48 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:29:48 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:29:48 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:29:48 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:29:48 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:29:48 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:29:48 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:29:53 ERROR ExtentReportManager:141 - Error during AI failure analysis: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+	at utils.ExtentReportManager.performAIFailureAnalysis(ExtentReportManager.java:127)
+	at utils.ExtentReportManager.onTestFailure(ExtentReportManager.java:98)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-01-29 17:30:00 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:30:00 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 30 | Pulse: 70 | BP: 140/70 | Type: Positive | Expected: Positive
+2026-01-29 17:30:00 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 30
+2026-01-29 17:30:01 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 17:30:01 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/70
+2026-01-29 17:30:01 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:30:02 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:30:05 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:30:05 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:30:05 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:30:05 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:30:05 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:30:05 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:30:13 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:30:13 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 29 | Pulse: 70 | BP: 120/Eighty | Type: Negative | Expected: Positive
+2026-01-29 17:30:13 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 29
+2026-01-29 17:30:14 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 17:30:14 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/Eighty
+2026-01-29 17:30:14 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:30:14 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:30:14 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:30:14 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:30:21 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:30:21 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 10 | Pulse: 62 | BP: One hundred and twenty /200 | Type: Negative | Expected: Positive
+2026-01-29 17:30:21 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 10
+2026-01-29 17:30:21 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 62
+2026-01-29 17:30:22 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: One hundred and twenty /200
+2026-01-29 17:30:22 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:30:22 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:30:22 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:30:22 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:30:30 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:30:30 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 18 | Pulse: 72 | BP: 135.5/65 | Type: Negative | Expected: Positive
+2026-01-29 17:30:30 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 18
+2026-01-29 17:30:30 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:30:30 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 135.5/65
+2026-01-29 17:30:31 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:30:31 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:30:31 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:30:31 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:30:37 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:30:37 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 18 | Pulse: 72 | BP: 155/62.7 | Type: Negative | Expected: Positive
+2026-01-29 17:30:37 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 18
+2026-01-29 17:30:37 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:30:38 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 155/62.7
+2026-01-29 17:30:38 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:30:38 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:30:38 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:30:38 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:30:45 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:30:45 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 19 | Pulse: 82 | BP: 0/0 | Type: Negative | Expected: Negative
+2026-01-29 17:30:45 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 19
+2026-01-29 17:30:45 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 82
+2026-01-29 17:30:45 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 0/0
+2026-01-29 17:30:46 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:30:46 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:30:49 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:30:49 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:30:49 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:30:49 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:30:49 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:30:49 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:30:50 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:30:56 ERROR ExtentReportManager:141 - Error during AI failure analysis: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "utils.ExtentReportManager.getTest()" is null
+	at utils.ExtentReportManager.performAIFailureAnalysis(ExtentReportManager.java:127)
+	at utils.ExtentReportManager.onTestFailure(ExtentReportManager.java:98)
+	at org.testng.internal.TestListenerHelper.runTestListeners(TestListenerHelper.java:115)
+	at org.testng.internal.invokers.TestInvoker.runTestResultListener(TestInvoker.java:285)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:777)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+2026-01-29 17:31:03 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:31:03 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: 72 | BP: 125-82 | Type: Negative | Expected: Positive
+2026-01-29 17:31:03 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 17:31:04 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:31:04 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125-82
+2026-01-29 17:31:04 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:31:04 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:31:04 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:31:04 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:31:11 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:31:11 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 27 | Pulse: 67 | BP: /85 | Type: Negative | Expected: Positive
+2026-01-29 17:31:11 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 27
+2026-01-29 17:31:11 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 67
+2026-01-29 17:31:11 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: /85
+2026-01-29 17:31:12 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:31:12 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:31:12 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:31:12 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:31:18 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:31:18 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 27 | Pulse: 67 | BP: 125/ | Type: Negative | Expected: Positive
+2026-01-29 17:31:18 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 27
+2026-01-29 17:31:18 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 67
+2026-01-29 17:31:19 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/
+2026-01-29 17:31:19 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:31:19 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:31:19 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:31:19 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:31:26 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:31:26 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 37 | Pulse: 77 | BP: 125/82 | Type: Positive | Expected: Positive
+2026-01-29 17:31:26 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 37
+2026-01-29 17:31:26 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 77
+2026-01-29 17:31:26 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/82
+2026-01-29 17:31:27 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:31:27 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:31:30 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:31:30 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:31:30 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:31:30 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:31:30 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:31:30 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:31:37 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:31:37 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 37 | Pulse: 77 | BP: 136 | Type: Negative | Expected: Positive
+2026-01-29 17:31:37 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 37
+2026-01-29 17:31:38 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 77
+2026-01-29 17:31:38 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 136
+2026-01-29 17:31:38 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:31:38 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:31:38 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:31:38 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:31:45 INFO  TC007_CalculatorValidationTest:28 - **** Started TC012_CalculatorValidationTest ****
+2026-01-29 17:31:45 INFO  TC007_CalculatorValidationTest:30 - Validating that the calculator form heading is present
+2026-01-29 17:31:45 INFO  TC007_CalculatorValidationTest:32 - Calculator form heading is present
+2026-01-29 17:31:51 INFO  TC007_CalculatorValidationTest:42 - Validating that the Age field is present in the calculator form
+2026-01-29 17:31:51 INFO  TC007_CalculatorValidationTest:44 - Age field is present
+2026-01-29 17:31:58 INFO  TC007_CalculatorValidationTest:54 - Validating that the Pulse Rate field is present in the calculator form
+2026-01-29 17:31:58 INFO  TC007_CalculatorValidationTest:56 - Pulse Rate field is present
+2026-01-29 17:32:04 INFO  TC007_CalculatorValidationTest:66 - Validating that the Blood Pressure field is present in the calculator form
+2026-01-29 17:32:04 INFO  TC007_CalculatorValidationTest:68 - Blood Pressure field is present
+2026-01-29 17:32:11 INFO  TC007_CalculatorValidationTest:78 - Validating that the Calculate button is present and clickable
+2026-01-29 17:32:11 INFO  TC007_CalculatorValidationTest:80 - Calculate button is present and clickable
+2026-01-29 17:32:11 INFO  TC007_CalculatorValidationTest:85 - **** Finished TC012_CalculatorValidationTest ****
+2026-01-29 17:44:49 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:44:49 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 0 | Pulse: 60 | BP: 70/31 | Type: Negative | Expected: Positive
+2026-01-29 17:44:49 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 0
+2026-01-29 17:44:50 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 17:44:50 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 70/31
+2026-01-29 17:44:51 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:44:51 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:44:51 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:44:51 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:44:57 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:44:57 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 1 | Pulse: 72 | BP: 120/80 | Type: Positive | Expected: Positive
+2026-01-29 17:44:57 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 1
+2026-01-29 17:44:57 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:44:57 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/80
+2026-01-29 17:44:58 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:44:58 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:45:01 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:45:01 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:45:01 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:45:01 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:45:01 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:45:01 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:45:08 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:45:08 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 69.5 | Pulse: 25 | BP: 160/91 | Type: Negative | Expected: Negative
+2026-01-29 17:45:08 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 69.5
+2026-01-29 17:45:08 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 25
+2026-01-29 17:45:09 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/91
+2026-01-29 17:45:09 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:45:09 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:45:12 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:45:12 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:45:12 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:45:12 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:45:12 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:45:12 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:45:13 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:45:18 INFO  ExtentReportManager:128 - AI analysis added to Extent Report
+2026-01-29 17:45:18 INFO  ExtentReportManager:135 - AI analysis added to Allure Report
+2026-01-29 17:45:25 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:45:25 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: -20 | Pulse: 26 | BP: 170/90 | Type: Negative | Expected: Positive
+2026-01-29 17:45:25 INFO  TC007_CalculatorValidationTest:96 - Entering Age: -20
+2026-01-29 17:45:25 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 26
+2026-01-29 17:45:26 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 170/90
+2026-01-29 17:45:26 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:45:26 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:45:26 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:45:26 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:45:32 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:45:32 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 130 | Pulse: 27 | BP: 140/60 | Type: Negative | Expected: Positive
+2026-01-29 17:45:32 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 130
+2026-01-29 17:45:32 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 27
+2026-01-29 17:45:33 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/60
+2026-01-29 17:45:33 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:45:34 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:45:34 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:45:34 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:45:40 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:45:40 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: abc | Pulse: 85 | BP: 135/70 | Type: Negative | Expected: Positive
+2026-01-29 17:45:40 INFO  TC007_CalculatorValidationTest:96 - Entering Age: abc
+2026-01-29 17:45:40 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 85
+2026-01-29 17:45:40 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 135/70
+2026-01-29 17:45:41 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:45:41 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:45:41 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:45:41 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:45:47 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:45:47 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: 60 | BP: 160/70 | Type: Positive | Expected: Positive
+2026-01-29 17:45:47 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 17:45:47 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 17:45:48 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/70
+2026-01-29 17:45:48 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:45:48 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:45:51 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:45:51 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:45:52 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:45:52 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:45:52 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:45:52 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:45:59 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:45:59 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: -25 | BP: 165/75 | Type: Negative | Expected: Negative
+2026-01-29 17:45:59 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 17:45:59 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: -25
+2026-01-29 17:46:00 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 165/75
+2026-01-29 17:46:00 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:46:00 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:46:03 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:46:03 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:46:04 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:46:04 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:46:04 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:46:04 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:46:04 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:46:09 INFO  ExtentReportManager:128 - AI analysis added to Extent Report
+2026-01-29 17:46:09 INFO  ExtentReportManager:135 - AI analysis added to Allure Report
+2026-01-29 17:46:16 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:46:16 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 45 | Pulse: abc | BP: 130/85 | Type: Negative | Expected: Positive
+2026-01-29 17:46:16 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 45
+2026-01-29 17:46:17 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: abc
+2026-01-29 17:46:17 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 130/85
+2026-01-29 17:46:17 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:46:17 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:46:17 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:46:17 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:46:24 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:46:24 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 69.5 | BP: 125/82 | Type: Negative | Expected: Negative
+2026-01-29 17:46:24 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:46:24 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 69.5
+2026-01-29 17:46:24 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/82
+2026-01-29 17:46:24 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:46:25 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:46:28 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:46:28 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:46:28 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:46:28 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:46:28 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:46:28 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:46:28 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:46:33 INFO  ExtentReportManager:128 - AI analysis added to Extent Report
+2026-01-29 17:46:33 INFO  ExtentReportManager:135 - AI analysis added to Allure Report
+2026-01-29 17:46:40 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:46:40 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 70 | BP: 140/70 | Type: Positive | Expected: Positive
+2026-01-29 17:46:40 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:46:40 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 17:46:41 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/70
+2026-01-29 17:46:41 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:46:42 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:46:45 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:46:45 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:46:45 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:46:45 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:46:45 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:46:45 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:46:52 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:46:52 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 0 | BP: 145/70 | Type: Negative | Expected: Negative
+2026-01-29 17:46:52 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:46:52 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 0
+2026-01-29 17:46:52 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 145/70
+2026-01-29 17:46:53 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:46:53 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:46:56 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:46:56 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:46:56 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:46:56 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:46:56 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:46:56 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:46:57 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:47:00 INFO  ExtentReportManager:128 - AI analysis added to Extent Report
+2026-01-29 17:47:00 INFO  ExtentReportManager:135 - AI analysis added to Allure Report
+2026-01-29 17:47:07 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:47:07 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 50 | Pulse: 9000 | BP: 140/60 | Type: Negative | Expected: Negative
+2026-01-29 17:47:07 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 50
+2026-01-29 17:47:07 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 9000
+2026-01-29 17:47:07 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/60
+2026-01-29 17:47:08 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:47:08 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:47:11 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:47:11 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:47:11 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:47:11 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:47:11 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:47:11 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:47:12 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:47:16 INFO  ExtentReportManager:128 - AI analysis added to Extent Report
+2026-01-29 17:47:16 INFO  ExtentReportManager:135 - AI analysis added to Allure Report
+2026-01-29 17:47:24 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:47:24 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 30 | Pulse: 70 | BP: 140/70 | Type: Positive | Expected: Positive
+2026-01-29 17:47:24 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 30
+2026-01-29 17:47:24 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 17:47:24 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 140/70
+2026-01-29 17:47:25 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:47:25 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:47:28 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:47:28 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:47:28 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:47:28 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:47:28 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:47:28 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:47:35 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:47:35 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 29 | Pulse: 70 | BP: 120/Eighty | Type: Negative | Expected: Positive
+2026-01-29 17:47:35 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 29
+2026-01-29 17:47:36 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 70
+2026-01-29 17:47:36 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/Eighty
+2026-01-29 17:47:36 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:47:36 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:47:36 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:47:36 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:47:43 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:47:43 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 10 | Pulse: 62 | BP: One hundred and twenty /200 | Type: Negative | Expected: Positive
+2026-01-29 17:47:43 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 10
+2026-01-29 17:47:43 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 62
+2026-01-29 17:47:44 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: One hundred and twenty /200
+2026-01-29 17:47:44 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:47:44 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:47:44 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:47:44 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:47:51 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:47:51 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 18 | Pulse: 72 | BP: 135.5/65 | Type: Negative | Expected: Positive
+2026-01-29 17:47:51 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 18
+2026-01-29 17:47:51 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:47:51 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 135.5/65
+2026-01-29 17:47:52 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:47:52 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:47:52 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:47:52 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:47:58 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:47:58 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 18 | Pulse: 72 | BP: 155/62.7 | Type: Negative | Expected: Positive
+2026-01-29 17:47:58 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 18
+2026-01-29 17:47:58 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:47:58 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 155/62.7
+2026-01-29 17:47:59 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:47:59 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:47:59 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:47:59 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:48:06 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:48:06 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 19 | Pulse: 82 | BP: 0/0 | Type: Negative | Expected: Negative
+2026-01-29 17:48:06 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 19
+2026-01-29 17:48:06 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 82
+2026-01-29 17:48:06 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 0/0
+2026-01-29 17:48:06 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:48:07 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:48:10 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:48:10 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:48:10 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:48:10 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:48:10 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:48:10 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:48:10 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:48:18 INFO  ExtentReportManager:128 - AI analysis added to Extent Report
+2026-01-29 17:48:18 INFO  ExtentReportManager:135 - AI analysis added to Allure Report
+2026-01-29 17:48:26 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:48:26 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 25 | Pulse: 72 | BP: 125-82 | Type: Negative | Expected: Positive
+2026-01-29 17:48:26 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 25
+2026-01-29 17:48:27 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:48:27 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125-82
+2026-01-29 17:48:27 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:48:27 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:48:27 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:48:27 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 27 | Pulse: 67 | BP: /85 | Type: Negative | Expected: Positive
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 27
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 67
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: /85
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:48:34 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:48:40 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:48:40 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 27 | Pulse: 67 | BP: 125/ | Type: Negative | Expected: Positive
+2026-01-29 17:48:40 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 27
+2026-01-29 17:48:40 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 67
+2026-01-29 17:48:41 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/
+2026-01-29 17:48:41 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:48:41 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:48:41 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:48:41 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:48:48 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:48:48 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 37 | Pulse: 77 | BP: 125/82 | Type: Positive | Expected: Positive
+2026-01-29 17:48:48 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 37
+2026-01-29 17:48:48 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 77
+2026-01-29 17:48:49 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 125/82
+2026-01-29 17:48:49 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:48:49 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:48:52 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:48:52 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:48:52 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:48:52 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:48:52 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:48:52 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:48:59 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:48:59 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 37 | Pulse: 77 | BP: 136 | Type: Negative | Expected: Positive
+2026-01-29 17:48:59 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 37
+2026-01-29 17:48:59 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 77
+2026-01-29 17:49:00 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 136
+2026-01-29 17:49:00 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:49:00 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:49:00 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:49:00 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:49:07 INFO  TC007_CalculatorValidationTest:28 - **** Started TC012_CalculatorValidationTest ****
+2026-01-29 17:49:07 INFO  TC007_CalculatorValidationTest:30 - Validating that the calculator form heading is present
+2026-01-29 17:49:07 INFO  TC007_CalculatorValidationTest:32 - Calculator form heading is present
+2026-01-29 17:49:12 INFO  TC007_CalculatorValidationTest:42 - Validating that the Age field is present in the calculator form
+2026-01-29 17:49:13 INFO  TC007_CalculatorValidationTest:44 - Age field is present
+2026-01-29 17:49:18 INFO  TC007_CalculatorValidationTest:54 - Validating that the Pulse Rate field is present in the calculator form
+2026-01-29 17:49:18 INFO  TC007_CalculatorValidationTest:56 - Pulse Rate field is present
+2026-01-29 17:49:24 INFO  TC007_CalculatorValidationTest:66 - Validating that the Blood Pressure field is present in the calculator form
+2026-01-29 17:49:25 INFO  TC007_CalculatorValidationTest:68 - Blood Pressure field is present
+2026-01-29 17:49:31 INFO  TC007_CalculatorValidationTest:78 - Validating that the Calculate button is present and clickable
+2026-01-29 17:49:31 INFO  TC007_CalculatorValidationTest:80 - Calculate button is present and clickable
+2026-01-29 17:49:31 INFO  TC007_CalculatorValidationTest:85 - **** Finished TC012_CalculatorValidationTest ****
+2026-01-29 17:56:41 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:56:41 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 0 | Pulse: 60 | BP: 70/31 | Type: Negative | Expected: Positive
+2026-01-29 17:56:41 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 0
+2026-01-29 17:56:41 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 17:56:41 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 70/31
+2026-01-29 17:56:42 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:56:42 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:56:42 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:56:42 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:56:48 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:56:48 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 1 | Pulse: 72 | BP: 120/80 | Type: Positive | Expected: Positive
+2026-01-29 17:56:48 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 1
+2026-01-29 17:56:48 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 17:56:48 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/80
+2026-01-29 17:56:49 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:56:49 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:56:52 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:56:52 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:56:52 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:56:52 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 17:56:52 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 17:56:52 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 17:56:59 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:56:59 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 69.5 | Pulse: 25 | BP: 160/91 | Type: Negative | Expected: Negative
+2026-01-29 17:56:59 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 69.5
+2026-01-29 17:57:00 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 25
+2026-01-29 17:57:00 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/91
+2026-01-29 17:57:00 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:57:01 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:57:04 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 17:57:04 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 17:57:04 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 17:57:04 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 17:57:04 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 17:57:04 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 17:57:05 INFO  ExtentReportManager:118 - Performing AI analysis for failed test: setData
+2026-01-29 17:57:10 INFO  ExtentReportManager:128 - AI analysis added to Extent Report
+2026-01-29 17:57:10 INFO  ExtentReportManager:135 - AI analysis added to Allure Report
+2026-01-29 17:57:17 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 17:57:17 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: -20 | Pulse: 26 | BP: 170/90 | Type: Negative | Expected: Positive
+2026-01-29 17:57:17 INFO  TC007_CalculatorValidationTest:96 - Entering Age: -20
+2026-01-29 17:57:17 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 26
+2026-01-29 17:57:17 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 170/90
+2026-01-29 17:57:18 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 17:57:18 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 17:57:18 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 17:57:18 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 17:57:24 INFO  TC007_CalculatorValidationTest:28 - **** Started TC012_CalculatorValidationTest ****
+2026-01-29 17:57:24 INFO  TC007_CalculatorValidationTest:30 - Validating that the calculator form heading is present
+2026-01-29 17:57:24 INFO  TC007_CalculatorValidationTest:32 - Calculator form heading is present
+2026-01-29 17:57:31 INFO  TC007_CalculatorValidationTest:42 - Validating that the Age field is present in the calculator form
+2026-01-29 17:57:31 INFO  TC007_CalculatorValidationTest:44 - Age field is present
+2026-01-29 17:57:38 INFO  TC007_CalculatorValidationTest:54 - Validating that the Pulse Rate field is present in the calculator form
+2026-01-29 17:57:38 INFO  TC007_CalculatorValidationTest:56 - Pulse Rate field is present
+2026-01-29 17:57:45 INFO  TC007_CalculatorValidationTest:66 - Validating that the Blood Pressure field is present in the calculator form
+2026-01-29 17:57:45 INFO  TC007_CalculatorValidationTest:68 - Blood Pressure field is present
+2026-01-29 17:57:52 INFO  TC007_CalculatorValidationTest:78 - Validating that the Calculate button is present and clickable
+2026-01-29 17:57:52 INFO  TC007_CalculatorValidationTest:80 - Calculate button is present and clickable
+2026-01-29 17:57:52 INFO  TC007_CalculatorValidationTest:85 - **** Finished TC012_CalculatorValidationTest ****
+2026-01-29 18:10:58 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 18:10:58 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 0 | Pulse: 60 | BP: 70/31 | Type: Negative | Expected: Positive
+2026-01-29 18:10:58 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 0
+2026-01-29 18:10:58 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 60
+2026-01-29 18:10:58 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 70/31
+2026-01-29 18:10:59 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 18:10:59 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 18:10:59 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 18:10:59 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 18:11:05 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 18:11:05 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 1 | Pulse: 72 | BP: 120/80 | Type: Positive | Expected: Positive
+2026-01-29 18:11:05 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 1
+2026-01-29 18:11:05 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 72
+2026-01-29 18:11:05 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 120/80
+2026-01-29 18:11:05 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 18:11:06 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 18:11:09 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 18:11:09 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 18:11:09 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 18:11:09 INFO  TC007_CalculatorValidationTest:149 - Expecting navigation to result page for valid inputs
+2026-01-29 18:11:09 INFO  TC007_CalculatorValidationTest:152 - Navigation to result page succeeded for valid inputs
+2026-01-29 18:11:09 INFO  TC007_CalculatorValidationTest:154 - Navigating back to the previous page
+2026-01-29 18:11:16 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 18:11:16 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: 69.5 | Pulse: 25 | BP: 160/91 | Type: Negative | Expected: Negative
+2026-01-29 18:11:16 INFO  TC007_CalculatorValidationTest:96 - Entering Age: 69.5
+2026-01-29 18:11:16 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 25
+2026-01-29 18:11:16 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 160/91
+2026-01-29 18:11:16 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 18:11:18 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 18:11:21 ERROR TC007_CalculatorValidationTest:123 - No alert appeared within timeout
+2026-01-29 18:11:21 INFO  TC007_CalculatorValidationTest:143 - No alert appeared. Verifying navigation result.
+2026-01-29 18:11:21 INFO  TC007_CalculatorValidationTest:146 - Current URL: https://hackvyatharth.github.io/Vitalguard_Team_Vanguardians/result.html
+2026-01-29 18:11:21 INFO  TC007_CalculatorValidationTest:161 - Expecting no navigation to result page for invalid inputs
+2026-01-29 18:11:21 ERROR TC007_CalculatorValidationTest:164 - Unexpected navigation to result page for invalid inputs
+2026-01-29 18:11:21 INFO  TC007_CalculatorValidationTest:166 - Navigating back to the previous page
+2026-01-29 18:11:22 INFO  ExtentReportManager:123 - Performing AI analysis for failed test: setData
+2026-01-29 18:11:27 INFO  ExtentReportManager:133 - AI analysis added to Extent Report
+2026-01-29 18:11:27 INFO  ExtentReportManager:140 - AI analysis added to Allure Report
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:90 - **** Started TC013_CalculatorFunctionalityTest iteration ****
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:91 - Test data => Age: -20 | Pulse: 26 | BP: 170/90 | Type: Negative | Expected: Positive
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:96 - Entering Age: -20
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:99 - Entering Pulse Rate: 26
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:102 - Entering Blood Pressure: 170/90
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:113 - Clicking Calculate button
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:119 - Waiting for alert presence (3 seconds)
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:130 - Alert appeared. Accepting alert.
+2026-01-29 18:11:36 INFO  TC007_CalculatorValidationTest:133 - Alert appeared for invalid inputs as expected
+2026-01-29 18:11:43 INFO  TC007_CalculatorValidationTest:28 - **** Started TC012_CalculatorValidationTest ****
+2026-01-29 18:11:43 INFO  TC007_CalculatorValidationTest:30 - Validating that the calculator form heading is present
+2026-01-29 18:11:43 INFO  TC007_CalculatorValidationTest:32 - Calculator form heading is present
+2026-01-29 18:11:50 INFO  TC007_CalculatorValidationTest:42 - Validating that the Age field is present in the calculator form
+2026-01-29 18:11:50 INFO  TC007_CalculatorValidationTest:44 - Age field is present
+2026-01-29 18:11:56 INFO  TC007_CalculatorValidationTest:54 - Validating that the Pulse Rate field is present in the calculator form
+2026-01-29 18:11:56 INFO  TC007_CalculatorValidationTest:56 - Pulse Rate field is present
+2026-01-29 18:12:03 INFO  TC007_CalculatorValidationTest:66 - Validating that the Blood Pressure field is present in the calculator form
+2026-01-29 18:12:03 INFO  TC007_CalculatorValidationTest:68 - Blood Pressure field is present
+2026-01-29 18:12:09 INFO  TC007_CalculatorValidationTest:78 - Validating that the Calculate button is present and clickable
+2026-01-29 18:12:09 INFO  TC007_CalculatorValidationTest:80 - Calculate button is present and clickable
+2026-01-29 18:12:09 INFO  TC007_CalculatorValidationTest:85 - **** Finished TC012_CalculatorValidationTest ****

@@ -24,7 +24,7 @@ public class TC001_URL_Validation extends BaseTest {
         tn = new TopNavigation(driver);
     }
 
-    @Test(priority = 1, groups = {"Sanity","Regression","Master","Functionality"})
+    @Test(priority = 1, groups = {"Sanity","Regression","Master","Functionality","Smoke"})
     public void urlMatches() {
         logger.info("**** Starting TC001_URL_Validation ****");
         try {
@@ -44,7 +44,7 @@ public class TC001_URL_Validation extends BaseTest {
         }
     }
 
-    @Test(priority = 2, groups = {"Sanity","Regression","Master","Functionality"})
+    @Test(priority = 2, groups = {"Sanity","Regression","Master","Functionality","Smoke"})
     public void isURLWorking(){
         try {
             logger.info("Validating that the homepage is loaded and key UI elements are present");

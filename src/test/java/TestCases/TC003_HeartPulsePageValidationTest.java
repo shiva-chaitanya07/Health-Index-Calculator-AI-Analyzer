@@ -168,7 +168,7 @@ public class TC003_HeartPulsePageValidationTest extends BaseTest {
             logger.info("Successfully navigated to Team Details section");
         } catch (AssertionError e) {
             logger.info("Test failed...did not navigate to Team Details section");
-            Assert.fail();
+            Assert.fail(e.getMessage());
         }
         logger.info("**** Finished TC005_HeartPulseFunctionalityTest ****");
     }

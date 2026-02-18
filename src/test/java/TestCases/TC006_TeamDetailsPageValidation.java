@@ -61,7 +61,7 @@ public class TC006_TeamDetailsPageValidation extends BaseTest {
         }
     }
 
-    @Test(priority = 4, groups = {"Sanity","Master","UI"})
+    @Test(priority = 4, groups = {"Sanity","Master","UI","Smoke"})
     public void isTeamDetailsPresent() {
         try {
             logger.info("Validating that team member details are displayed on Team Details page");
@@ -105,7 +105,7 @@ public class TC006_TeamDetailsPageValidation extends BaseTest {
         }
     }
 
-    @Test(priority = 3, groups = {"Regression","Master","Functionality"})
+    @Test(priority = 3, groups = {"Regression","Master","Functionality","Smoke"})
     public void gotoBloodPressure() {
         try {
             logger.info("Navigating to Blood Pressure section from Team Details/Home");
@@ -120,7 +120,7 @@ public class TC006_TeamDetailsPageValidation extends BaseTest {
         }
     }
 
-    @Test(priority = 4, groups = {"Sanity","Master","Functionality"})
+    @Test(priority = 4, groups = {"Sanity","Master","Functionality","Smoke"})
     public void gotoHeartPulse() {
         try {
             logger.info("Navigating to Heart Pulse section from Team Details/Blood Pressure");

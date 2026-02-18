@@ -1,4 +1,3 @@
-
 package TestCases;
 
 import DataProviders.MainDataProvider;
@@ -25,13 +24,15 @@ public class TC008_ResultsPageValidationTest extends BaseTest {
 
     @BeforeMethod(alwaysRun = true)
     public void initPages() {
+        logger.info("**** initPages: starting page object initialization ****");
         // driver is guaranteed to be non-null after BaseTest.setUp
         topNav = new TopNavigation(driver);
         res = new ResultPage(driver);
         cf = new CalculatorForm(driver);
+        logger.info("initPages: TopNavigation, ResultPage, CalculatorForm initialized");
     }
 
-    @Test(priority = 1, groups = {"Regression","Master","UI"})
+    @Test(priority = 1, groups = {"Regression","Master","UI","Smoke"})
     public void resultPageUICheck() {
         logger.info("**** Started TC014_ResultsPageUITest ****");
         try {
@@ -74,10 +75,23 @@ public class TC008_ResultsPageValidationTest extends BaseTest {
 
         } catch (AssertionError e) {
             logger.info("Test failed...One or more Result Page UI elements are not as expected");
+            logger.info("AssertionError: " + e.getMessage());
             Assert.fail(e.getMessage());
         }  finally {
-            logger.info("**** Finished TC014_ResultsPageUITest ****");
+            try {
+                String beforeNav = driver.getCurrentUrl();
+                logger.info("resultPageUICheck: URL before navigate().back(): " + beforeNav);
+            } catch (Exception e) {
+                logger.info("resultPageUICheck: unable to read URL before navigate back: " + e.getMessage());
+            }
             driver.navigate().back();
+            try {
+                String afterNav = driver.getCurrentUrl();
+                logger.info("resultPageUICheck: URL after navigate().back(): " + afterNav);
+            } catch (Exception e) {
+                logger.info("resultPageUICheck: unable to read URL after navigate back: " + e.getMessage());
+            }
+            logger.info("**** Finished TC014_ResultsPageUITest ****");
         }
     }
 
@@ -119,18 +133,32 @@ public class TC008_ResultsPageValidationTest extends BaseTest {
                 logger.info("Soft assertions failed for this resultPageCheck iteration: " + ae.getMessage());
                 throw ae; // bubble up to mark the iteration failed
             } finally {
+                try {
+                    String beforeNav = driver.getCurrentUrl();
+                    logger.info("resultPageCheck: URL before navigate().back(): " + beforeNav);
+                } catch (Exception e) {
+                    logger.info("resultPageCheck: unable to read URL before navigate back: " + e.getMessage());
+                }
+                driver.navigate().back();
+                try {
+                    String afterNav = driver.getCurrentUrl();
+                    logger.info("resultPageCheck: URL after navigate().back(): " + afterNav);
+                } catch (Exception e) {
+                    logger.info("resultPageCheck: unable to read URL after navigate back: " + e.getMessage());
+                }
                 logger.info("**** Finished TC015_ResultPageFunctionalityTest :: resultPageCheck iteration ****");
             }
         }
     }
 
-    @Test(priority = 3, groups = {"Sanity","Master","Functionality"},dataProvider = "resultPageCheck", dataProviderClass = MainDataProvider.class)
+    @Test(priority = 3, groups = {"Sanity","Master","Functionality","Smoke"},dataProvider = "resultPageCheck", dataProviderClass = MainDataProvider.class)
     void isScrollable(String age, String pulse, String bp) {
         logger.info("**** TC015 :: isScrollable validation started ****");
         try {
             cf.enterAge(age);
             cf.enterPulse(pulse);
             cf.enterBloodPressure(bp);
+            logger.info("Inputs entered for isScrollable test");
             cf.clickCalculate();
             WebElement textArea = driver.findElement(By.id("feedback"));
             logger.info("Located feedback textarea by id=feedback");
@@ -163,18 +191,32 @@ public class TC008_ResultsPageValidationTest extends BaseTest {
                 logger.info("Soft assertions failed for isScrollable: " + ae.getMessage());
                 throw ae;
             } finally {
+                try {
+                    String beforeNav = driver.getCurrentUrl();
+                    logger.info("isScrollable: URL before navigate().back(): " + beforeNav);
+                } catch (Exception e) {
+                    logger.info("isScrollable: unable to read URL before navigate back: " + e.getMessage());
+                }
+                driver.navigate().back();
+                try {
+                    String afterNav = driver.getCurrentUrl();
+                    logger.info("isScrollable: URL after navigate().back(): " + afterNav);
+                } catch (Exception e) {
+                    logger.info("isScrollable: unable to read URL after navigate back: " + e.getMessage());
+                }
                 logger.info("**** TC015 :: isScrollable validation finished ****");
             }
         }
     }
 
-    @Test(priority = 4, groups = {"Sanity","Master","Functionality"},dataProvider = "resultPageCheck", dataProviderClass = MainDataProvider.class)
+    @Test(priority = 4, groups = {"Sanity","Master","Functionality","Smoke"},dataProvider = "resultPageCheck", dataProviderClass = MainDataProvider.class)
     void isResizable(String age, String pulse, String bp) {
         logger.info("**** TC015 :: isResizable validation started ****");
         try {
             cf.enterAge(age);
             cf.enterPulse(pulse);
             cf.enterBloodPressure(bp);
+            logger.info("Inputs entered for isResizable test");
             cf.clickCalculate();
             WebElement textArea = driver.findElement(By.id("feedback"));
             logger.info("Located feedback textarea by id=feedback");
@@ -204,9 +246,22 @@ public class TC008_ResultsPageValidationTest extends BaseTest {
                 logger.info("Soft assertions failed for isResizable: " + ae.getMessage());
                 throw ae;
             } finally {
+                try {
+                    String beforeNav = driver.getCurrentUrl();
+                    logger.info("isResizable: URL before navigate().back(): " + beforeNav);
+                } catch (Exception e) {
+                    logger.info("isResizable: unable to read URL before navigate back: " + e.getMessage());
+                }
+                driver.navigate().back();
+                try {
+                    String afterNav = driver.getCurrentUrl();
+                    logger.info("isResizable: URL after navigate().back(): " + afterNav);
+                } catch (Exception e) {
+                    logger.info("isResizable: unable to read URL after navigate back: " + e.getMessage());
+                }
                 logger.info("**** TC015 :: isResizable validation finished ****");
             }
         }
     }
-    
+
 }

@@ -13,7 +13,7 @@ public class DataParsing {
 
    public Object[][] parseExcel() throws IOException {
 
-        FileInputStream file=new FileInputStream("C:\\Users\\2457784\\IdeaProjects\\Health_Index_Calculator\\TestData\\AllSuccessTests.xlsx");
+        FileInputStream file=new FileInputStream("C:\\Users\\2457784\\IdeaProjects\\Health_Index_Calculator\\TestData\\TestDataSmall.xlsx");
         XSSFWorkbook workbook=new XSSFWorkbook(file);
         XSSFSheet sheet=workbook.getSheet("Sheet1");
         int rows=sheet.getLastRowNum();

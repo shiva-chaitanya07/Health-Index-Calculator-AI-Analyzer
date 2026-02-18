@@ -9,6 +9,9 @@ public class HomePage extends BasePage {
     public HomePage(WebDriver driver){
         super(driver);
     }
+
+
+
     @FindBy(xpath="//div[@class='image']/img")
      WebElement image;
     @FindBy(css=".calc") WebElement calculatorForm;

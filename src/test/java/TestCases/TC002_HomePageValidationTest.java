@@ -21,7 +21,7 @@ public class TC002_HomePageValidationTest extends BaseTest {
         tn = new TopNavigation(driver);
     }
 
-    @Test(priority = 1, groups = {"Regression","Master","UI","Functionality"})
+    @Test(priority = 1, groups = {"Regression","Master","UI","Functionality","Smoke"})
     void goToHomePage() {
         logger.info("**** Started TC002_HomePageValidationTest ****");
         try {
@@ -74,7 +74,7 @@ public class TC002_HomePageValidationTest extends BaseTest {
         }
     }
 
-    @Test(priority = 5, groups = {"Regression","Master","UI"})
+    @Test(priority = 5, groups = {"Regression","Master","UI","Smoke"})
     void isTopNavPresent() {
         try {
             logger.info("Validating the presence of the top navigation bar on Home page");
@@ -104,7 +104,7 @@ public class TC002_HomePageValidationTest extends BaseTest {
 //        }
 //    }
 
-    @Test(priority = 2, groups = {"Sanity","Master","Functionality"})
+    @Test(priority = 2, groups = {"Sanity","Master","Functionality","Smoke"})
     public void gotoHeartPulse() {
         try {
             logger.info("Navigating to Heart Pulse page from Home");
@@ -149,7 +149,7 @@ public class TC002_HomePageValidationTest extends BaseTest {
         }
     }
 
-    @Test(priority = 5, groups = {"Regression","Master","Functionality"})
+    @Test(priority = 5, groups = {"Regression","Master","Functionality","Smoke"})
     public void gotoTeamDetails() {
         try {
             logger.info("Navigating to Team Details page from Home");
@@ -164,7 +164,7 @@ public class TC002_HomePageValidationTest extends BaseTest {
         }
     }
 
-    @Test(priority = 6, groups = {"Sanity","Master","Functionality"})
+    @Test(priority = 6, groups = {"Sanity","Master","Functionality","Smoke"})
     public void goHomeViaLogoText() {
         try {
             logger.info("Navigating to Home page via logo text");

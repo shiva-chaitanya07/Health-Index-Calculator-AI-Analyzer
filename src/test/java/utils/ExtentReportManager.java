@@ -1,5 +1,7 @@
 package utils;
 
+import io.qameta.allure.Allure;
+import org.apache.logging.log4j.Logger;
 import org.testng.ITestListener;
 
 import org.testng.ITestContext;
@@ -12,10 +14,14 @@ import com.aventstack.extentreports.Status;
 import com.aventstack.extentreports.reporter.ExtentSparkReporter;
 import com.aventstack.extentreports.reporter.configuration.Theme;
 import org.testng.internal.BaseClassFinder;
-
+import org.apache.logging.log4j.LogManager;
+import org.apache.logging.log4j.Logger;
 import java.awt.*;
+import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Paths;
 import java.text.SimpleDateFormat;
 import java.util.Date;
 import java.util.List;
@@ -25,8 +31,9 @@ public class ExtentReportManager implements ITestListener
 {
     public ExtentSparkReporter sparkReporter;  // UI of the report
     public ExtentReports extent;  //populate common info on the report
-    public ExtentTest test; // creating test case entries in the report and update status of the test methods
-
+    private static ThreadLocal<ExtentTest> testt = new ThreadLocal<>();
+    public static ExtentTest test; // creating test case entries in the report and update status of the test methods
+    private static final Logger log= LogManager.getLogger(ExtentReportManager.class);
     String repName;
 
     public void onStart(ITestContext context) {
@@ -87,10 +94,77 @@ public class ExtentReportManager implements ITestListener
         try{
             String impPath=base.captureScreen(result.getName());
             test.addScreenCaptureFromPath(impPath);
+            byte[] sb= Files.readAllBytes(Paths.get(impPath));
+            Allure.addAttachment("Screenshot ", new ByteArrayInputStream(sb));
         } catch (IOException e1) {
             e1.printStackTrace();
         }
 
+        performAIFailureAnalysis(result);
+    }
+
+    private void performAIFailureAnalysis(ITestResult result) {
+        try {
+            AIFailureAnalyzer analyzer = AIFailureAnalyzer.getInstance();
+
+            if (!analyzer.isEnabled()) {
+                log.debug("AI Failure Analysis is disabled");
+                return;
+            }
+
+            String testName = result.getName();
+            Throwable throwable = result.getThrowable();
+            String errorMessage = throwable != null ? throwable.getMessage() : "Unknown error";
+            String stackTrace = getStackTraceAsString(throwable);
+
+            // Get test method parameters/arguments
+            Object[] testParameters = result.getParameters();
+
+            log.info("Performing AI analysis for failed test: " + testName);
+
+            // Get AI analysis with test parameters
+            String analysis = analyzer.analyzeFailure(testName, errorMessage, stackTrace, testParameters);
+
+            if (analysis != null && !analysis.isEmpty()) {
+                // Add to Extent Report (HTML formatted)
+                String extentFormatted = analyzer.formatForExtentReport(analysis);
+                if (extentFormatted != null) {
+                    test.log(Status.INFO, extentFormatted);
+                    log.info("AI analysis added to Extent Report");
+                }
+
+                // Add to Allure Report
+                String allureFormatted = analyzer.formatForAllureReport(analysis);
+                if (allureFormatted != null) {
+                    Allure.addAttachment("AI Failure Analysis", "text/plain", allureFormatted);
+                    log.info("AI analysis added to Allure Report");
+                }
+            } else {
+                log.warn("AI analysis returned empty result for test: " + testName);
+            }
+        } catch (Exception e) {
+            log.error("Error during AI failure analysis: " + e.getMessage(), e);
+            // Don't fail the test reporting if AI analysis fails
+        }
+    }
+    private String getStackTraceAsString(Throwable throwable) {
+        if (throwable == null) {
+            return "No stack trace available";
+        }
+        StringBuilder sb = new StringBuilder();
+        sb.append(throwable.toString()).append("\n");
+        for (StackTraceElement element : throwable.getStackTrace()) {
+            sb.append("\tat ").append(element.toString()).append("\n");
+        }
+        // Include cause if present
+        Throwable cause = throwable.getCause();
+        if (cause != null) {
+            sb.append("Caused by: ").append(cause.toString()).append("\n");
+            for (StackTraceElement element : cause.getStackTrace()) {
+                sb.append("\tat ").append(element.toString()).append("\n");
+            }
+        }
+        return sb.toString();
     }
 
     public void onTestSkipped(ITestResult result) {
@@ -116,4 +190,9 @@ public class ExtentReportManager implements ITestListener
                 e.printStackTrace();
             }
     }
+
+    public static ExtentTest getTest() {
+        return testt.get();
+    }
+
 }

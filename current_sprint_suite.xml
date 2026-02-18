@@ -1,0 +1,30 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Current Sprint Suite" parallel="false">
+        <groups>
+            <run>
+                <include name="current_sprint"/>
+
+            </run>
+        </groups>
+    <listeners>
+        <listener class-name="utils.ExtentReportManager"/>
+    </listeners>
+
+    <test thread-count="5" name="Current Sprint Test" preserve-order="true">
+
+        <parameter name="os" value="Windows"/>
+        <parameter name="browser" value="chrome"/>
+        <classes>
+                        <class name="TestCases.TC001_URL_Validation"/>
+                        <class name="TestCases.TC002_HomePageValidationTest"/>
+                        <class name="TestCases.TC003_HeartPulsePageValidationTest"/>
+                        <class name="TestCases.TC004_BloodPressurePageValidationTest"/>
+                        <class name="TestCases.TC005_AgeFactorPageValidation"/>
+                        <class name="TestCases.TC006_TeamDetailsPageValidation"/>
+                        <class name="TestCases.TC007_CalculatorValidationTest"/>
+                        <class name="TestCases.TC008_ResultsPageValidationTest"/>
+
+        </classes>
+    </test>
+
+</suite>

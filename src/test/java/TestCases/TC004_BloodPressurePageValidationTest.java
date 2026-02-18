@@ -37,7 +37,7 @@ public class TC004_BloodPressurePageValidationTest extends BaseTest {
         }
     }
 
-    @Test(priority = 2, groups = {"Sanity","Master","UI"})
+    @Test(priority = 2, groups = {"Sanity","Master","UI","Smoke"})
     public void isTopNavPresent() {
         try {
             logger.info("Validating the presence of the top navigation bar on Blood Pressure page");
